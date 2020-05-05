@@ -1,5 +1,5 @@
 # Introduction
-Olsen Framework is an efficient and modular mission making framework designed to help create large scale, high quality Arma 3 scenarios. Although originally designed for United Operations scenarios, it can be used in different types of communities and servers due to it's modular nature and high flexibility.
+Olsen Framework is an efficient and modular mission making framework designed to help create large scale, high quality Arma 3 scenarios. It can be used in different types of communities and servers due to it's modular nature and high flexibility.
 
 ## Code Editor
 I highly recommend using a code editor like [**Notepad++**](http://notepad-plus-plus.org/download/). It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for ArmA 3 code but, setting Notepad++ language to **C++** should be sufficient.  
