@@ -2,21 +2,11 @@
 Olsen Framework is an efficient and modular mission making framework designed to help create large scale, high quality Arma 3 scenarios. It can be used in different types of communities and servers due to it's modular nature and high flexibility.
 
 ## Code Editor
-I highly recommend using a code editor like [**Notepad++**](http://notepad-plus-plus.org/download/). It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for ArmA 3 code but, setting Notepad++ language to **C++** should be sufficient.  
-As an alternative you can also use [**Sublime Text**](http://www.sublimetext.com/2) or [**Atom**](https://atom.io/), it also has a plugin for SQF syntax highlighting.
+I highly recommend using a code editor like [**Notepad++**](http://notepad-plus-plus.org/download/) or [**Visual Studio**](https://code.visualstudio.com/). It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for ArmA 3 code [**here**](http://www.armaholic.com/page.php?id=8680).  
+As an alternative you can also use [**Atom**](https://atom.io/), it also has [**a plugin**](https://atom.io/packages/language-arma-atom) for SQF syntax highlighting with snippets and [**a linter**](https://atom.io/packages/linter-sqf).
 
 ## Important Note
-The Arma 3 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the [**issue tracker**](https://github.com/dklollol/Olsen-Framework-Arma-3/issues) and let me make a framework compatible module, so that **others can benefit** from the feature.
-
-# Framework structure
-Overview of the file structure in the framework, also being an index into the framework.
-* core
-* [[modules|Modules]]
-* [[customization|Customization]]
-* [[utility|Utility]]
-* init.sqf
-* description.ext
-* preinit.sqf
+The Arma 3 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the [**issue tracker**](https://github.com/Bear-Cave-ArmA/Olsen-Framework-Arma-3/issues) and let me make a framework compatible module, so that **others can benefit** from the feature.
 
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
@@ -28,19 +18,30 @@ The following features are currently hard coded into the framework so you will h
 * [[Vehicle Custom Gear|vehGear.sqf]]
 * [[Time-Limit|settings.sqf]]
 
+# Using the Framework
+Utilizing the framework to make a mission consists of:
+- editing the `modules/modules.sqf` file to include the modules you wish to use in your mission
+- customizing the module settings by editing the `modules/<module name>/settings.sqf` file for each module
+- customizing the main missions settings and briefings by editing the files within the customization folder
+- creating the mission inside the editor
+
+See the ***[[Making your first mission|Making your first mission]]*** page for a guide to create your first mission.
+
+# Framework structure
+Overview of the file structure in the framework, also being an index into the framework.
+* core
+* [[modules|Modules]]
+* [[customization|Customization]]
+* init.sqf
+* description.ext
+
 # Current modules
 This is a list of all the currently available framework modules.
 
 Modules that are ON by default:
 * Anti-ND
 * Auto track AI assets
-* Disconnected player body removal
-* Vanilla EG spectator
-* Interact menu debug
 * JIP Teleport
-* Start on safe
-* Start with earplugs
-
 
 Remaining modules:
 * End screen
@@ -51,6 +52,7 @@ Remaining modules:
 * Capture zone
 * Mission parameters
 * Extract
+* Headless AI
 * Hostage
 * Marker control
 * Radio channel names
@@ -61,6 +63,3 @@ Remaining modules:
 * Start on team color
 * Start text
 * Task control
-
-___
-#***[[Making your first mission|Making your first mission]]***
