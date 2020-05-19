@@ -9,5 +9,6 @@
 #### [Modules](https://github.com/Bear-Cave-ArmA/Olsen-Framework-Arma-3/wiki/Modules) 
 ## Contributing  
 #### [Getting Started](https://github.com/Bear-Cave-ArmA/Olsen-Framework-Arma-3/wiki/Contributing:-Getting-Started)  
-#### [Building a Module](https://github.com/Bear-Cave-ArmA/Olsen-Framework-Arma-3/wiki/Contributing:-Building-a-Module)  
+#### [Building a Module](https://github.com/Bear-Cave-ArmA/Olsen-Framework-Arma-3/wiki/Contributing:-Building-a-Module) 
+## 
 
