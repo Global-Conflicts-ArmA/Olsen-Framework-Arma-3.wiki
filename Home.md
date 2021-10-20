@@ -1,12 +1,12 @@
 # Introduction
-Olsen Framework is an efficient and modular mission making framework designed to help create large scale, high quality Arma 3 scenarios. It can be used in different types of communities and servers due to it's modular nature and high flexibility.
+GC Framework (based on Olsen's Framework) is an efficient and modular mission making framework designed to help create large scale, high quality ArmA 3 scenarios. It can be used in different types of communities and servers due to it's modular nature and high flexibility.
 
 ## Code Editor
-I highly recommend using a code editor like [**Notepad++**](http://notepad-plus-plus.org/download/) or [**Visual Studio**](https://code.visualstudio.com/). It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for ArmA 3 code [**here**](http://www.armaholic.com/page.php?id=8680).  
+We highly recommend using a code editor like [**Notepad++**](http://notepad-plus-plus.org/download/) or [**Visual Studio**](https://code.visualstudio.com/). It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for ArmA 3 code [**here**](http://www.armaholic.com/page.php?id=8680).  
 As an alternative you can also use [**Atom**](https://atom.io/), it also has [**a plugin**](https://atom.io/packages/language-arma-atom) for SQF syntax highlighting with snippets and [**a linter**](https://atom.io/packages/linter-sqf).
 
 ## Important Note
-The Arma 3 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the [**issue tracker**](https://github.com/Bear-Cave-ArmA/Olsen-Framework-Arma-3/issues) and let me make a framework compatible module, so that **others can benefit** from the feature.
+The ArmA 3 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the [**issue tracker**](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/issues) and let us make a framework compatible module, so that **others can benefit** from the feature.
 
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
@@ -44,22 +44,42 @@ Modules that are ON by default:
 * JIP Teleport
 
 Remaining modules:
-* End screen
-* AI Skill
-* AO Limit
+* ArmA 3 End Screen
+* ACE Medical customisation
 * ACRE Babel setup
+* AI Attack
+* AI Behaviour
+* AI Drivers
+* AI Link
+* AI Skill
+* Ambient Animation
+* Ambient Effects
+* Backpack on Chest
 * Call Mission
 * Capture zone
+* Cover Map
+* CVC Check
 * Mission parameters
 * Extract
+* Firemission
+* Gas Script
+* Grad Fortifications
 * Headless AI
 * Hostage
+* Knock Down
+* Kobold Billboards
+* Kobold Daylight
 * Marker control
 * Radio channel names
 * Radio scrambler
-* Setup timer
-* Start in parachute
-* Start on radio channel
-* Start on team color
-* Start text
-* Task control
+* Random Scenario
+* Remove Map
+* Self Actions
+* Setup Timer
+* Start in Parachute
+* Start in Vehicle
+* Start on Team Colour
+* Start Text
+* Task Control
+* Vehicle Boost
+* Weapon Helper
