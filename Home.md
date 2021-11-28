@@ -13,7 +13,7 @@ The following features are currently hard coded into the framework so you will h
 * [[End Screen]]
 * [[End Conditions|endConditions]]
 * Spectating
-* [[Briefing|briefing.sqf]]
+* [[Briefing]]
 * [[Infantry Custom Gear|gear.sqf]]
 * [[Vehicle Custom Gear|vehGear.sqf]]
 * [[Time-Limit|settings.sqf]]
