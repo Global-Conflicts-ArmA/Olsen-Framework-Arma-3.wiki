@@ -1,30 +1,6 @@
 # This page will document all public functions available in framework. Note that additionally a short description of every function can be found at the top of it's respective file.
 
-
-
-**FNC_InArea**
-
-	Description:
-		Checks if unit is within area of marker, supports all shapes
-
-	Parameters:
-		- unit [object]
-		- name of marker [string]
-
-	Returns:
-		is unit in marker [bool]
-
-	Example:
-		[player, "minefield"] call FNC_InArea
-
-		Result:
-			true/false depending on unit's position
-			Returned: true/false [bool]
-
-
-***
-
-**FNC_AreaCount**
+**FW_fnc_AreaCount**
 
 	Description:
 		Counts units on set side in area of set diameter around object.
@@ -39,7 +15,7 @@
 		amount of units in area [number]
 
 	Example:
-		[WEST, 100, base] call FNC_AreaCount
+		[WEST, 100, base] call FW_fnc_AreaCount
 
 		Result:
 			units in set area are counted
@@ -48,7 +24,7 @@
 
 ***
 
-**FNC_EndMission**
+**FW_fnc_EndMission**
 
 	Description:
 		Ends mission in orderly fashion and displays end screen.
@@ -60,7 +36,7 @@
 		nothing
 
 	Example:
-		"USMC Victory" call FNC_EndMission
+		"USMC Victory" call FW_fnc_EndMission
 
 		Result:
 			mission is ended and above message is displayed on end screen
@@ -69,7 +45,7 @@
 
 ***
 
-**FNC_CasualtyPercentage**
+**FW_fnc_CasualtyPercentage**
 
 	Description:
 		Returns casualty percentage for set team
@@ -81,7 +57,7 @@
 		casualty percentage (1-100) [number]
 
 	Example:
-		"USMC" call FNC_CasualtyPercentage
+		"USMC" call FW_fnc_CasualtyPercentage
 		Result:
 			casualty percentage for USMC is returned
 			Returned: 70 [number]
@@ -89,7 +65,7 @@
 
 ***
 
-**FNC_CasualtyCount**
+**FW_fnc_CasualtyCount**
 
 	Description:
 		Counts number of casualties on set team
@@ -101,7 +77,7 @@
 		casualty count [number]
 
 	Example:
-		"USMC" call FNC_CasualtyCount
+		"USMC" call FW_fnc_CasualtyCount
 
 		Result:
 			number of casualties for USMC is returned
@@ -110,7 +86,7 @@
 
 ***
 
-**FNC_Alive**
+**FW_fnc_IsAlive**
 
 	Description:
 		Checks if unit is considered alive by framework
@@ -122,7 +98,7 @@
 		unit's state [bool]
 
 	Example:
-		player call FNC_Alive
+		player call FW_fnc_IsAlive
 
 		Result:
 			player's state is returned
@@ -131,49 +107,7 @@
 
 ***
 
-**FNC_HasEmptyPositions**
-
-	Description:
-		checks if vehicle has available positions
-
-	Parameters:
-		- vehicle [object]
-
-	Returns:
-		empty positions [bool]
-
-	Example:
-		(vehicle player) call FNC_HasEmptyPositions
-
-		Result:
-			player's vehicle has no free positions
-			Returned: false [bool]
-
-
-***
-
-**FNC_InVehicle**
-
-	Description:
-		Checks if unit is in a vehicle
-
-	Parameters:
-		- unit [object]
-
-	Returns:
-		is unit in a vehicle [bool]
-
-	Example:
-		player call FNC_InVehicle
-
-		Result:
-			yep
-			Returned: true [bool]
-
-
-***
-
-**FNC_AddTeam**
+**FW_fnc_AddTeam**
 
 	Description:
 		Adds team
@@ -186,7 +120,7 @@
 		nothing
 
 	Example:
-		[WEST, "NATO", "player"] call FNC_AddTeam
+		[WEST, "NATO", "player"] call FW_fnc_AddTeam
 
 		Result:
 			new team is created
@@ -195,28 +129,7 @@
 
 ***
 
-**FNC_NotTrackUnit**
-
-	Description:
-		Disable tracking of unit by framework
-
-	Parameters:
-		- unit [object]
-
-	Returns:
-		nothing
-
-	Example:
-		player call FNC_NotTrackUnit
-
-		Result:
-			player is not tracked by framework
-			Returned: nothing
-
-
-***
-
-**FNC_DebugMessage**
+**FW_fnc_DebugMessage**
 
 	Description:
 		Display on-screen debug message.
@@ -228,7 +141,7 @@
 		nothing
 
 	Example:
-		"Hello World" call FNC_DebugMessage
+		"Hello World" call FW_fnc_DebugMessage
 
 		Result:
 			debug message displayed
@@ -237,7 +150,7 @@
 
 ***
 
-**FNC_TrackAsset**
+**FW_fnc_TrackAsset**
 
 	Description:
 		Sets asset to be tracked by framework
@@ -251,7 +164,7 @@
 		nothing
 
 	Example:
-		[tank, "T90", "VDV"] call FNC_TrackAsset
+		[tank, "T90", "VDV"] call FW_fnc_TrackAsset
 
 		Result:
 			Asset is tracked
@@ -260,7 +173,7 @@
 
 ***
 
-**FNC_RemoveAllGear**
+**FW_fnc_RemoveAllGear**
 
 	Description:
 		Removes all gear from unit.
@@ -272,7 +185,7 @@
 		nothing
 
 	Example:
-		player call FNC_RemoveAllGear
+		player call FW_fnc_RemoveAllGear
 
 		Result:
 			player's gear removed
@@ -281,7 +194,7 @@
 
 ***
 
-**FNC_RemoveAllVehicleGear**
+**FW_fnc_RemoveAllVehicleGear**
 
 	Description:
 		Clear cargo of a vehicle.
@@ -293,7 +206,7 @@
 		nothing
 
 	Example:
-		tank call FNC_RemoveAllVehicleGear
+		tank call FW_fnc_RemoveAllVehicleGear
 
 		Result:
 			tank's cargo cleared
@@ -302,7 +215,7 @@
 
 ***
 
-**FNC_GearScript**
+**FW_fnc_GearScript**
 
 	Description:
 		Run gearscript on set unit.
@@ -316,7 +229,7 @@
 		nothing
 
 	Example:
-		[this, "SL", "1'1"] call FNC_GearScript
+		[this, "SL", "1'1"] call FW_fnc_GearScript
 
 		Result:
 			Add SL loadout to unit, set it's group name to 1'1.
@@ -325,7 +238,7 @@
 
 ***
 
-**FNC_VehicleGearScript**
+**FW_fnc_VehGearScript**
 
 	Description:
 		Add set loadout to vehicle.
@@ -338,7 +251,7 @@
 		nothing
 
 	Example:
-		[this, "HUMMVEE"] call FNC_VehicleGearScript
+		[this, "HUMMVEE"] call FW_fnc_VehicleGearScript
 
 		Result:
 			Vehicle receives HUMVEE loadout.
@@ -347,7 +260,7 @@
 
 ***
 
-**FNC_AddItem**
+**FW_fnc_AddItem**
 
 	Description:
 		Add item to local unit. Can specify container and amount.
@@ -361,7 +274,7 @@
 		nothing
 
 	Example:
-		["ItemMap", 1, "uniform"] call FNC_AddItem;
+		["ItemMap", 1, "uniform"] call FW_fnc_AddItem;
 
 		Result:
 			Map added to uniform.
@@ -370,7 +283,7 @@
 
 ***
 
-**FNC_AddItemRandom**
+**FW_fnc_AddItemRandom**
 
 	Description:
 		Add item random to local unit. Can specify container and amount.
@@ -391,7 +304,7 @@
 
 ***
 
-**FNC_AddItemVehicle**
+**FW_fnc_AddItemVehicle**
 
 	Description:
 		Add item to vehicle's cargo.
@@ -404,7 +317,7 @@
 		nothing
 
 	Example:
-		["30Rnd_556x45_Stanag", 8] call FNC_AddItemVehicle
+		["30Rnd_556x45_Stanag", 8] call FW_fnc_AddItemVehicle
 
 		Result:
 			8 STANAGS added to vehicle inventory.
@@ -412,7 +325,7 @@
 
 ***
 
-**FNC_AddItemVehicleRandom**
+**FW_fnc_AddItemVehicleRandom**
 
 	Description:
 		Add random item to vehicle's cargo.
@@ -428,24 +341,3 @@
 
 		Result:
 			n/a
-
-
-***
-
-**FNC_countTeam**
-
-    Description:
-        Get unit count for set team.
-        
-    Parameters:
-        - team name [string]
-        
-    Returns:
-        unit count [number]
-        
-    Example:
-        "USMC" call FNC_countTeam
-        
-            Result:
-                Amount of alive units in USMC is returned
-                Returned: 10
