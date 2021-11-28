@@ -1,11 +1,14 @@
-[Did you read the introduction?](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki#introduction)
+[Did you read the introduction?](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki#introduction)
+
+# PLEASE NOTE THESE INSTRUCTIONS REFER TO FILE / FUNCTION / DIRECTORY NAMES AND LOCATIONS WHICH ARE RELEVANT TO THE OLD FRAMEWORK. MUCH IS THE SAME BUT PLEASE BEAR THAT IN MIND WHEN TRYING TO FOLLOW THESE INSTRUCTIONS
+----------------------
 
 # Part 1. Setting up mission using Olsen Framework
 
 ### Open 3D editor, choose a map you want your mission to take place on and save it under temporary name.
 ![image](http://imgur.com/N2YMzb2.jpg)
 
-### Find the mission in %UserProfile%\Documents\Arma 3 - Other Profiles\ -Profile name-\missions. [Download the framework](https://github.com/dklollol/Olsen-Framework-Arma-3/releases) and add it to the mission folder.
+### Find the mission in %UserProfile%\Documents\Arma 3 - Other Profiles\ -Profile name-\missions. [Download the framework](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/releases) and add it to the mission folder.
 ![image](http://imgur.com/0Dqn5ZV.png)
 
 # Part 2. Setting up the playable units
@@ -48,7 +51,7 @@
 
 # Part 4. Writing the briefing
 
-### Now that the scenario has been setup, write the [[briefing|briefing.sqf]]. See [UO Briefing Guidelines](http://www.unitedoperations.net/wiki/Briefing_Guidelines) for sample briefing. For excellent example of a complex briefing visit [UO Enhanced Briefing Preset](https://github.com/PaxJaromeMalues/uo_enhanced_briefing_preset) repository.
+### Now that the scenario has been setup, write the [[briefing|briefing.sqf]]. See the `customization\briefings` and `customization\enhanced_briefings` directories.
 
 # Part 5. Setting up the end conditions
 
