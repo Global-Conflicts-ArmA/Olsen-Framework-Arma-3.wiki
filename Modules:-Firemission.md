@@ -18,6 +18,8 @@ In the init of any players you want to be able to call in artillery firemissions
 
 `[this, [<artillery units available>]] call FW_fnc_FIREMIS_ArtMakePlayerObserver;`
 
+Once in game, any player playing as a unit who is designated an observer, will then be able to use the GUI to call in firemissions via the [ACE self interaction menu](https://ace3mod.com/wiki/feature/interaction.html#21-opening-the-self-interaction-menu).
+
 For example:
 
 `[this, [mortar1, mortar2]] call FW_fnc_FIREMIS_ArtMakePlayerObserver;`
