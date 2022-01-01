@@ -23,11 +23,40 @@ For example:
 `[this, [mortar1, mortar2]] call FW_fnc_FIREMIS_ArtMakePlayerObserver;`
 
 ## Setup for AI
-In the init of any AI you want to be able to call in artillery firemissions put this:
+The setup for AI has many options to account for how effective you want them to be, this is useful to balance difficulty in the mission. You can make enemy artillery absolutely lethal or just inconvenient.
 
-
-`[this, [<artillery units available>]] call FW_fnc_FIREMIS_RegisterForwardObserver;`
+The parameters for the `FW_fnc_FIREMIS_RegisterForwardObserver` function are explained here:
+* 0: unit <object>
+* 1: guns Array<object> aviable guns for the observer
+* 2: knowledgerequired <int>(0,4) https://community.bistudio.com/wiki/knowsAbout
+* 3: minRange <float> minimum range between firemission to stop massive 10 batteries shooting 1 guy (300 is good)
+* 4: viewRange <int> max range the unit can see
+* 5: dispersion <int> dispersion in meters
+* 6: burstCount <int> number of bursts to fire
+* 7: roundsPerBurst <int> number of rounds per burst
+* 8: burstWaitTime <int> downtime between bursts
+* 9: minSpottedDistance <int> range in m of how close a spotting round needs to be to be accepted
+* 10: roundIndex <int> ammunition index from FUNC(FIREMIS_Dia_GetAmmoDisplayNameAndIndex)
 
 For example:
 
 `[this, [arty11, arty12, arty13, arty14], 1, 300, 1000, 10, 5, 10, 300, 150, 0] call FW_fnc_FIREMIS_RegisterForwardObserver;`
+
+## Setup for artillery units
+No setup is required for artillery units except for placing them, however if you'd like more control over each unit you can use the `FW_fnc_FIREMIS_SetArtilleryData` function.
+
+The parameters are explained here:
+* 0: unit <object>
+* 1: fireRate		 <float>(1, 999)	firerate modifier. gunFireRate * modifier;
+* 2: accuracy		 <float>			accuracy in meters
+* 3: spottingAccuracy <object>		   spotting round accuracy in meters
+* 4: aimtime		  <float>			time needed before spotting rounds will be fired in seconds
+* 5: calculationtime  <float>			time needed to calculate and prep after spotting round and before actual firemission in seconds
+* 6: customName	   <string>		   custom name for the artillery gun used in the player FO dialog
+* 7: unlimitedAmmo	<bool>			 true for unlimited ammo in gun
+
+Values of `-1` will mean the default setting is left for that parameter.
+
+For example:
+
+`[this, -1, -1, -1, -1, -1, "Artillery piece", true] call FW_fnc_FIREMIS_SetArtilleryData; // This will give the artillery battery unlimited ammo`
