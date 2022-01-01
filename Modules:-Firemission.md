@@ -61,4 +61,6 @@ Values of `-1` will mean the default setting is left for that parameter.
 
 For example:
 
-`[this, -1, -1, -1, -1, -1, "Artillery piece", true] call FW_fnc_FIREMIS_SetArtilleryData; // This will give the artillery battery unlimited ammo`
+`[this, -1, -1, -1, -1, -1, "Artillery piece", true] call FW_fnc_FIREMIS_SetArtilleryData;`
+
+This will give the artillery battery unlimited ammo.
