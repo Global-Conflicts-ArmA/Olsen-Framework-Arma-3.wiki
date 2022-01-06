@@ -75,4 +75,5 @@ Use the `FW_fnc_DoConstantArtillery` function, this can be used to tell a unit t
 * 4: delayModifier <int> - A range from 0 to the delay modifier value (in seconds) is added to the minimum delay
 
 **Example (in your `modules\firemission\settings.sqf` file):**
+
 `[MORT1, "ao", 100, 10, 5] call FUNC(FIREMIS_DoConstantArtillery);`
