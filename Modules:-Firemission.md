@@ -64,3 +64,15 @@ For example:
 `[this, -1, -1, -1, -1, -1, "Artillery piece", true] call FW_fnc_FIREMIS_SetArtilleryData;`
 
 This will give the artillery battery unlimited ammo.
+
+# Specific use cases
+## I want artillery to constantly fire at a target all mission
+Use the `FW_fnc_DoConstantArtillery` function, this can be used to tell a unit to constantly fire at a target with unlimited ammo, this is useful for constant suppression of an area during a mission or for immersion purposes. It takes as arguments:
+* 0: unit <object> - The unit to command fire
+* 1: target <marker name, object> - The target to fire at
+* 2: dispersion <int> - How close to the target to fire within
+* 3: minDelay <int> - The minimum delay between firing (in seconds)
+* 4: delayModifier <int> - A range from 0 to the delay modifier value (in seconds) is added to the minimum delay
+
+**Example (in your `modules\firemission\settings.sqf` file):**
+`[MORT1, "ao", 100, 10, 5] call FUNC(FIREMIS_DoConstantArtillery);`
