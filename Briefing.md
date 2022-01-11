@@ -71,3 +71,42 @@ You can use **`<br/>`** to make line breaks, just like pressing enter.
     ENDTAB;
 
     };
+
+# Available fonts
+You can use fonts in your briefing, if you want to give it a particular look.
+
+**These are the currently available fonts:**
+```BITSTREAM
+CAVEAT
+ENH_BlankFont
+EtelkaMonospacePro
+EtelakMonospaceProBold
+EtelkaNarrowMediumPro
+LCD14
+LucidaConsoleB
+PixelSplitterBold
+PuristaBold
+PuristaLight
+PuristaMedium
+PuristaSemibold
+rhs_digital_font
+rhs_digital_font_rus
+rhs_digital_font_var
+rhs_font_rus
+rhsusf_digital_font
+rhsusf_digital_font_usa
+rhsusf_digital_font_var
+rhsusf_font_stencil
+rhsusf_txled
+RobotoCondensed
+RobotoCondensedBold
+RobotoCondensedLight
+TahomaB
+tt202base_vn
+tt2020base_vn_bold
+tt2020style_e_vn
+tt2020style_e_vn_bold
+Zeppelin32
+Zeppelin32Mono
+Zeppelin33
+Zeppelin33Italic```
