@@ -38,48 +38,61 @@ Overview of the file structure in the framework, also being an index into the fr
 # Current modules
 This is a list of all the currently available framework modules.
 
-Modules that are ON by default:
-* Anti-ND
-* Auto track AI assets
-* JIP Teleport
-
-Remaining modules:
-* ArmA 3 End Screen
-* ACE Medical customisation
-* ACRE Babel setup
-* AI Attack
-* AI Behaviour
+### Modules that are ON by default:
+* ACRE Setup
 * AI Drivers
+* Anti ND
+* JIP
+* Self Actions
+* Weapon Helper
+
+### Remaining modules:
+* A3 Endscreen
+* ACE Medical
+* AI Behaviour
 * AI Link
 * AI Skill
+* AI Tasks
 * Ambient Animation
 * Ambient Effects
-* Backpack on Chest
+* AO Limit
+* AO Limit Soft
+* Backpack On Chest
+* Billboards
 * Call Mission
-* Capture zone
+* Capture Zone
+* Clicker
 * Cover Map
+* Currency
 * CVC Check
-* Mission parameters
+* Daylight
+* Env Parameters
 * Extract
 * Firemission
-* Gas Script
+* Gas
 * Grad Fortifications
 * Headless AI
 * Hostage
+* In Game Brief
 * Knock Down
-* Kobold Billboards
-* Kobold Daylight
-* Marker control
-* Radio channel names
-* Radio scrambler
-* Random Scenario
+* Marker Control
+* Paraflare
+* Rank Icons
 * Remove Map
-* Self Actions
+* Set Face
 * Setup Timer
-* Start in Parachute
-* Start in Vehicle
-* Start on Team Colour
+* Snow
+* Start In Parachute
+* Start In Vehicle
+* Start On Team Color
 * Start Text
 * Task Control
+* Tracking Markers
+* Start In Vehicle
 * Vehicle Boost
-* Weapon Helper
+
+### Experimental modules:
+These modules may or may not work and aren't supported in their current state
+* AI Attack
+* Radio Messages
+* Random Scenario
