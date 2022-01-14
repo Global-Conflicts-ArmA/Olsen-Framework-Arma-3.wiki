@@ -6,7 +6,7 @@
 ### [Briefings](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Briefing) 
 ### [End Screen](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/End-Screen) 
 ## Modules
-### [Modules](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Modules)
+### [Module Structure](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Modules)
 ### [[Firemission|Modules:-Firemission]]
 ## Contributing  
 ### [Getting Started](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Contributing:-Getting-Started)  
