@@ -179,8 +179,8 @@
 
 	Parameters:
 		- unit [object]
-                - radio class [string]
-                - radio channel [int]
+            - radio class [string]
+            - radio channel [int]
 
 	Returns:
 		nothing
