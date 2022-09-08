@@ -186,7 +186,7 @@
 		nothing
 
 	Example:
-                [this, "ACRE_PRC343", 2] call FW_fnc_ACRES_SetRadio;
+            [this, "ACRE_PRC343", 2] call FW_fnc_ACRES_SetRadio;
 
 		Result:
 			player's radio channel set
