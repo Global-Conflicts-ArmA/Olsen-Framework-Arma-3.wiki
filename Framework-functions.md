@@ -172,6 +172,28 @@
 
 
 ***
+**FW_fnc_ACRES_SetRadio**
+
+	Description:
+		Set radio channel for a unit.
+
+	Parameters:
+		- unit [object]
+                - radio class [string]
+                - radio channel [int]
+
+	Returns:
+		nothing
+
+	Example:
+[this, "ACRE_PRC343", 2] call FW_fnc_ACRES_SetRadio;
+
+		Result:
+			player's radio channel set
+			Returned: nothing
+
+
+***
 
 **FW_fnc_RemoveAllGear**
 
