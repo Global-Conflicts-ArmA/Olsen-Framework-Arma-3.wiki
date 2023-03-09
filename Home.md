@@ -76,7 +76,7 @@ This is a list of all the currently available framework modules.
 * In Game Brief
 * Knock Down
 * Marker Control
-* Paraflare
+* [[Paraflare|ParaFlare]]
 * Rank Icons
 * Remove Map
 * Set Face
