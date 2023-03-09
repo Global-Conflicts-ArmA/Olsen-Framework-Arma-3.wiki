@@ -12,7 +12,7 @@ The ArmA 3 coding community is riddled with **bad code** based on **guess work**
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
 * [[End Screen]]
 * [[End Conditions|endConditions]]
-* Spectating
+* [[Spectating|Spectating]]
 * [[Briefing]]
 * [[Infantry Custom Gear|gear.sqf]]
 * [[Vehicle Custom Gear|vehGear.sqf]]
