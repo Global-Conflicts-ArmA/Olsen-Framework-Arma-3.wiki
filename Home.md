@@ -32,8 +32,8 @@ Overview of the file structure in the framework, also being an index into the fr
 * core
 * [[modules|Modules]]
 * [[customization|Customization]]
-* init.sqf
-* description.ext
+* [init.sqf](https://community.bistudio.com/wiki/Event_Scripts#init.sqf)
+* [description.ext](https://community.bistudio.com/wiki/Description.ext)
 
 # Current modules
 This is a list of all the currently available framework modules.
