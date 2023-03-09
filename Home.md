@@ -28,11 +28,10 @@ Utilizing the framework to make a mission consists of:
 See the ***[[Making your first mission|Making your first mission]]*** page for a guide to create your first mission.
 
 # Framework structure
-Overview of the file structure in the framework, also being an index into the framework.
-* core
-* [[modules|Modules]]
+An overall overview of the file structure in the framework, also being an index into the framework.
+* [[core|core]]
 * [[customization|Customization]]
-* [init.sqf](https://community.bistudio.com/wiki/Event_Scripts#init.sqf)
+* [[modules|Modules]]
 * [description.ext](https://community.bistudio.com/wiki/Description.ext)
 
 # Current modules
