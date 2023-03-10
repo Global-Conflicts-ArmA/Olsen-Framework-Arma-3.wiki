@@ -80,14 +80,12 @@ This is a list of all the currently available framework modules.
 * Remove Map
 * Set Face
 * Setup Timer
-* Snow
+* [[Snow|Snow]]
 * Start In Parachute
-* Start In Vehicle
 * Start On Team Color
 * Start Text
 * Task Control
 * Tracking Markers
-* Start In Vehicle
 * Vehicle Boost
 
 ### Experimental modules:
