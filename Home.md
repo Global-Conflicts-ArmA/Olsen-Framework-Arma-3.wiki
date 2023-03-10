@@ -60,7 +60,7 @@ This is a list of all the currently available framework modules.
 * Billboards
 * Call Mission
 * Capture Zone
-* Clicker
+* [[Clicker|Clicker]]
 * Cover Map
 * Currency
 * CVC Check
