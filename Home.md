@@ -70,7 +70,7 @@ This is a list of all the currently available framework modules.
 * Firemission
 * Gas
 * Grad Fortifications
-* [[Headless AI|Headless AI]]
+* [[Headless AI|Headless-AI:Home]]
 * Hostage
 * In Game Brief
 * Knock Down
