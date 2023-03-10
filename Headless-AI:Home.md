@@ -1,4 +1,3 @@
-# Headless AI
 ### What is the headless AI module?
 The Headless AI module aims to do two things: 
 * provide a way for offloading AI properly on a headless client machine without the use of the `setOwner` commands, including gathering all info from the spawn objects and recreating them locally on the headless client.
