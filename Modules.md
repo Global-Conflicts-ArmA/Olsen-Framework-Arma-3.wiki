@@ -1,16 +1,28 @@
-The module system has been introduced to make it easier to control the **features** of your mission and have a **complete overview**.
+# What are modules?
+
+Modules are separate additions to the core framework meant to group features and settings together. They will typically have a settings file that needs to be tailored before the module can be properly activated. Modules can provide specialized functions and behaviours that can enable mission makers to add features to their missions such as immersive snow effects, clicker sound functionality, capture zones, and more.
 
 # modules.sqf
-The modules.sqf file controls which modules are enabled for the mission. To **add** a module **#include "PathToRoot.sqf"** is used and to **disable** a module you can simply put **`//`** in front of the **#include** line.
+The modules.sqf file controls which modules are enabled for the mission. To **activate** a module uncomment the include line:
+```sqf
+//#include "start_text\root.sqf"
+```
+to ->
+```sqf
+#include "start_text\root.sqf"
+```
+to **disable** a module you can simply put **`//`** in front of the **#include** line again.
 
 Example:
-
-    //#include "start_text\root.sqf"
-    #include "jip_teleport\root.sqf"
-    #include "marker_control\root.sqf"
+```sqf
+//#include "start_text\root.sqf"
+#include "jip_teleport\root.sqf"
+#include "marker_control\root.sqf"
+```
 
 # Module structure
-The modules are compiled and called in their own environments so there is no **danger** of addressing other **local variables**. The **name** of the module is dictated by the **folder name**. The module can contain **anything** but there are **2 files** in the module that have to follow the module **design convention**, the init.sqf and settings.sqf.
+
+Modules are structured with their own folder, functions, and variables. Each module is structured differently but most modules will have their own `COMPONENT` value which will dictate the name for variables and functions. eg: a module with a `COMPONENT` name of `HOST` and a function name of `isRescued` will generate a global function value of `HOST_fnc_isRescued` that can be used globally. Variable names will simply be the `COMPONENT` value combined with the variable name, separated by an underscore.
 
 Module structure example:
 
@@ -21,43 +33,39 @@ Module structure example:
         - teleportAction.sqf
 
 ### root.sqf
-This file is essential part of any module. It allows the framework to compile init and preinit files. It shouldn't be modified by the user and consists of two parts:
+This is the "activation" file for the module. It is where the framework first includes the module. At various times during initialization the root.sqf is included. Different configs are defined within `#ifdef` blocks, eg:
 
-    #ifdef framework
+```sqf
+#ifdef description_external_functions
+	#include "functions\CfgFunctions.hpp"
+#endif
+```
 
-        #include "init.sqf"
+This enables the framework to include entries to various config classes. 
 
-    #endif
+### init
 
-if module contains `init.sqf`, and:
+Module inits are activated via the [XEH init classes](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)#extended_preinit_eventhandlers) eg:
 
-    #ifdef preinit
+```sqf
+#ifdef description_XEH_PreInit
+	class COMPONENT {
+		clientInit = "'' call compile preprocessFileLineNumbers 'modules\hostage\preInitClient.sqf'";
+	};
+#endif
+```
 
-        #include "preinit.sqf"
+### settings.sqf/.hpp
+If the module has any **settings** then the settings.sqf or settings.hpp file must be made. It is **important** to properly comment the settings so that the mission maker can **tweak** the module to his needs. The following is an example of the settings for the clicker module:
 
-    #endif
-if module contains `preinit.sqf`.
+```sqf
+// actionKey that activates the clicker sound. This will determine the binded key for the action
+// actionKey names can be found at https://community.bistudio.com/wiki/inputAction/actions
+GVAR(actionKey) = "nightVision";
 
-### init.sqf
-The init.sqf is the **start** of the module, from here **anything** is possible. But if the module has any **settings** then `#include "settings.sqf"` has to be put at the start of the file, so that the **settings** are included.
+// array of possible randomly selected clicker sounds, in .ogg format.
+GVAR(soundArray) = ["cricket1.ogg"];
 
-Example:
-
-    #include "settings.sqf"
-    
-    if (!isDedicated) then {
-        if (((leader player) distance player) >  LEADERDISTANCE) then {
-    ...
-
-### settings.sqf
-If the module has any **settings** then the settings.sqf file must be made. Inside the settings.sqf file all **settings** have to be declared using `#define` so that the module doesn't take up unnecessary variable space. It is **important** to properly comment the settings so that the mission maker can **tweak** the module to his needs.
-
-Example:
-
-    // LEADERDISTANCE
-    // On spawn, if your squad leader is further then LEADERDISTANCE away, you get the option to teleport to him.
-    #define LEADERDISTANCE 200
-    
-    // SPAWNDISTANCE
-    // If you move SPAWNDISTANCE away from your spawnpoint you loose the option to teleport.
-    #define SPAWNDISTANCE 200
+// level of volume generated by clicker. 1 - 2 are recommended, 5 is max.
+GVAR(volume) = 1;
+```
