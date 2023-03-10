@@ -62,7 +62,7 @@ To achieve this, you must first place a marker in your mission, give it a variab
 ```sqf
 This is how you create <marker name='markerName'>ClickableText</marker>.
 ```
-Where it says ```markerName```, this will be the variable of the marker to place, with your highlighted/clickable text being in-between the ```><```
+Where it says ```markerName```, this will be the variable of the marker you placed with your highlighted/clickable text being in-between the ```><```
 
 https://user-images.githubusercontent.com/4511118/224182043-fc60afc3-107f-40ff-9ae2-fcbe1e9b9953.mp4  
 
@@ -71,8 +71,8 @@ If you wanted to add an image to your brief, then add the following line
 ```sqf
 <img image='MyImageNameHere.jpg' width='360' height='524' />
 ```
-
-Where it says ```MyImageNameHere.jpg``` edit this to your files name and format.  
+```Images\MyImageNameHere.jpg``` edit this to your the path/directory, filename and format.  
+If the file is in the root directory, you only need to edit the filename and format type. 
 You can also adjust the width and height. Arma's briefing tabs are very narrow but have infinite height.  
 - Do note only .paa or .jpg file formats are supported.
 
