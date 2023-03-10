@@ -100,3 +100,40 @@ Put stuff here which may be game breaking to the general player base, custom com
 
 The changelog is where you detail all the tweaks, changes, and edit to your mission, version by version.  
 This helps users to understand what you've changed since the last version.
+
+## These are the currently available fonts:
+```
+CAVEAT
+ENH_BlankFont
+EtelkaMonospacePro
+EtelakMonospaceProBold
+EtelkaNarrowMediumPro
+LCD14
+LucidaConsoleB
+PixelSplitterBold
+PuristaBold
+PuristaLight
+PuristaMedium
+PuristaSemibold
+rhs_digital_font
+rhs_digital_font_rus
+rhs_digital_font_var
+rhs_font_rus
+rhsusf_digital_font
+rhsusf_digital_font_usa
+rhsusf_digital_font_var
+rhsusf_font_stencil
+rhsusf_txled
+RobotoCondensed
+RobotoCondensedBold
+RobotoCondensedLight
+TahomaB
+tt202base_vn
+tt2020base_vn_bold
+tt2020style_e_vn
+tt2020style_e_vn_bold
+Zeppelin32
+Zeppelin32Mono
+Zeppelin33
+Zeppelin33Italic
+```
