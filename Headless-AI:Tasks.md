@@ -10,5 +10,35 @@ Patrol is the default task if no assigned task or waypoints have been detected f
 * taskRadius = radius of the patrol area (default 30)
 
 ```sqf
-[this, "task", "patrol", "taskPos", getPos hillLogicObject, "taskRadius", 200] call PZAI_fnc_setInit
+[this, "task", "PATROL", "taskPos", getPos hillLogicObject, "taskRadius", 200] call PZAI_fnc_setInit
+```
+
+### Perimeter Patrol
+
+Perimeter Patrol is the same as the patrol task except waypoints are chosen along the outside radius of the area selected, meaning that the group will patrol around the perimeter of the area chosen instead of random points throughout it.
+
+* taskPos = position which the patrol radius emanates from (defaults to group spawn position)
+* taskRadius = radius of the patrol area (default 30)
+
+```sqf
+[this, "task", "PERIMPATROL", "taskPos", getPos hillLogicObject, "taskRadius", 200] call PZAI_fnc_setInit
+```
+
+### Sentry
+
+Sentry has the group move back and forth between their start position and a waypoint at their set taskPos. If no taskPos is set, they go to a waypoint the taskRadius distance in front of them and back until contact.
+
+* taskPos = position that the group patrols to before cycling back to their spawn position
+* taskRadius = distance of the sentry waypoint from spawn pos (default 30)
+
+```sqf
+[this, "task", "SENTRY", "taskPos", getPos hillLogicObject, "taskRadius", 200] call PZAI_fnc_setInit
+```
+
+### Stationary
+
+Stationary tasks set the group still, disabling their pathing while letting the AI rotate and chance stances. This is ideal for hand placing AI within buildings or fortifications to create entrenched enemies. 
+
+```sqf
+[this, "task", "STATIONARY"] call PZAI_fnc_setInit
 ```
