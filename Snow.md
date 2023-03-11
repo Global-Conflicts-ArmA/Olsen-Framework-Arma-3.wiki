@@ -1,7 +1,9 @@
-# Snow
+## Description
 
 The snow module generates snow and cold breathing effects. Includes effects for shivering, breathing, snow fall, and snow fog. 
 
+
+## Usage
 ```sqf
 // Enables the snowfall feature
 GVAR(snowfall) = false;
