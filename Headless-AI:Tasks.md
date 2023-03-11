@@ -54,10 +54,52 @@ Defend will detect occupyable buildings and set the AI group members within buil
 [this, "task", "DEFEND", "taskPos", getPos townLogicObject, "taskRadius", 150] call PZAI_fnc_setInit
 ```
 
+### Attack
+
+Attack will direct the AI to attack the taskPos position provided. 
+
+* taskPos = position that the group attacks
+* taskRadius = radius completion of the attack waypoint
+
+```sqf
+[this, "task", "ATTACK", "taskPos", getPos townLogicObject, "taskRadius", 25] call PZAI_fnc_setInit
+```
+
+### Assault
+
+Assault will direct the AI to attack the taskPos position provided in a more aggressive manner towards a directed enemy position. AI will continue at full speed until they detect enemy within their AssaultEngageDistance or they reach their taskRadius distance from their taskPos.
+
+* taskPos = position that the group assaults
+* taskRadius = radius completion of the assault task, at which distance the AI will go to a regular attack task
+* AssaultEngageDistance = distance at which the AI will respond to fire or enemy detection and start an assault, otherwise fire and enemy detection is ignored and AI will continue towards taskPos
+
+```sqf
+[this, "task", "ASSAULT", "taskPos", getPos townLogicObject, "taskRadius", 25, "AssaultEngageDistance", 200] call PZAI_fnc_setInit
+```
+
 ### Loiter
 
 Loiter will have the AI choose random actions of loitering, resting, casually patrolling, to simulate a relaxed loitering posture. 
 
 ```sqf
 [this, "task", "LOITER"] call PZAI_fnc_setInit
+```
+
+### Bunker
+
+Bunker is a special task for an entrenched group that you want to extend the range at which it fires at enemies, as well as tailor the frequency and accuracy of fire.
+
+* note - for stationary task groups single members can be set to bunker mode in their unit init:
+```sqf
+[this, "Bunker", true] call PZAI_fnc_setInit
+```
+Bunker accuracy, spotting, and fire behaviour can be globally set in the `modules\headless_ai\settings\bunker.hpp` file, or set individually in the unit init.
+
+* bunkerDistance = max distance at which the bunker AI can fire (default 1200)
+* aimedAdjust = accuracy of the unit (default 0.999)
+* AimConeAdjust = cone adjustment (default 0.975)
+* AimDistAdjust = distance adjustment (default 0.00024)
+
+```sqf
+[this, "task", "BUNKER"] call PZAI_fnc_setInit
 ```
