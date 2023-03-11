@@ -42,3 +42,22 @@ Stationary tasks set the group still, disabling their pathing while letting the 
 ```sqf
 [this, "task", "STATIONARY"] call PZAI_fnc_setInit
 ```
+
+### Defend
+
+Defend will detect occupyable buildings and set the AI group members within building positions via the garrison task. If no buildings are found, it will switch to the Defend task and the AI will look for cover objects, or at least set into a defensive formation.
+
+* taskPos = position that the group defends from
+* taskRadius = distance of search function for buildings, as well as the max search area for cover objects if in defend task.
+
+```sqf
+[this, "task", "DEFEND", "taskPos", getPos townLogicObject, "taskRadius", 150] call PZAI_fnc_setInit
+```
+
+### Loiter
+
+Loiter will have the AI choose random actions of loitering, resting, casually patrolling, to simulate a relaxed loitering posture. 
+
+```sqf
+[this, "task", "LOITER"] call PZAI_fnc_setInit
+```
