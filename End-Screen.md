@@ -3,11 +3,15 @@ The end screen is shown when the mission has been completed based on the [[End C
 # End scenario
 The end screen comes up when 
 ```sqf
-"TEXT" call FUNC(EndMission)
+<MISSION END MESSAGE: STRING> call FUNC(EndMission)
 ```
 or 
 ```sqf
-[<MISSION END MESSAGE: STRING>, <MISSION END WARN MESSAGE: STRING | OPTIONAL>, <TIME TO WAIT: NUMBER | OPTIONAL>] call FUNC(SoftEndMission);
+[
+ <MISSION END MESSAGE: STRING>, 
+ <MISSION END WARN MESSAGE: STRING | OPTIONAL>, 
+ <TIME TO WAIT: NUMBER | OPTIONAL>
+] call FUNC(SoftEndMission);
 ```
  is called from the [[End Conditions|End-Conditions]].
 
@@ -15,7 +19,7 @@ You can use **`<br/>`** to make line breaks, just like pressing enter, in the en
 
 Example: 
 ```sqf
-    "BLUFOR WIN!" call FUNC(EndMission);
+"BLUFOR WIN!" call FUNC(EndMission);
 ```
 # Setting up teams
 The teams displayed on the end screen are configured in the [[serverSettings.sqf]] file
