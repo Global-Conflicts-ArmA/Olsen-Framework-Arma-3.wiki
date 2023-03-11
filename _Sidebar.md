@@ -8,6 +8,7 @@
 ## Modules
 ### [Module Structure](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Modules)
 ### [[Firemission|Modules:-Firemission]]
+### [[Headless AI|Modules:-HeadlessAI]]
 ## Contributing  
 ### [Getting Started](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Contributing:-Getting-Started)  
 ### [Building a Module](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Contributing:-Building-a-Module) 
