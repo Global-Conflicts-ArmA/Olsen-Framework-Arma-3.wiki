@@ -8,8 +8,8 @@ In the frameworks init folder, you'll find the following init.sqf files:
 ```PostInitClient.sqf``` - Executes the file on only the clients after the briefing screen.   
 ```PostInitGlobal.sqf``` - Executes the file all machines, i.e all clients and the server.  
 ```PostInitServer.sqf``` - Executes the file on only the server after the briefing screen.  
-```PreInitClient.sqf``` - Executes the file on only the clients the during map screen.  
+```PreInitClient.sqf``` - Executes the file on only the clients during map screen.  
 ```PreInitGlobal.sqf``` - Executes the file on all machines, i.e all clients and the server, during map screen brief.  
-```PreInitServer.sqf``` - Executes the file on only the server the during map screen.  
+```PreInitServer.sqf``` - Executes the file on only the server during map screen.  
 
 You can find more information on init files [here.](https://community.bistudio.com/wiki/Event_Scripts#init.sqs)
