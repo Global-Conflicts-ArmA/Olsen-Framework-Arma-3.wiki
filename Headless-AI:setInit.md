@@ -24,12 +24,36 @@ Having it broken up via setting names and setting values allows mission makers t
 
 Tasks are set by group init akin to other setInit function parameters. Please see [[tasks|Headless-AI:tasks]]
 
+## Setting group IDs
+
+Group IDs visible in the spectator menu are set via the `groupID` setting with a string value.
+
+```sqf
+[this, "task", "stationary", "groupID", "Alpha 1-1"] call PZAI_fnc_setInit;
+```
+
 ## Setting item names / variables
 
 Because the item is recreated on the headless client machine, it needs to be reassigned a variable name if you wish to use one. The setting for variable names is `varName` and the input value is a string of the varname desired. If two items are spawned with the same desired varName, the latter item will receive an underscore and a number suffix. eg ("Tank", "Tank_1")
 
 ```sqf
 [this, "varName", "hostage1"] call PZAI_fnc_setInit;
+```
+
+## Setting Olsen gearscript values
+
+The olsen gearscript can be called by the `gear` setting with the value being a string of the type, akin to the regular olsen gearscript parameters for type.
+
+```sqf
+[this, "gear", "1989VDV_RF"] call PZAI_fnc_setInit;
+```
+
+## Setting stances
+
+The stance setting can be used if a mission maker wants to force the stance for an entire group, or to specify a stance in the unit init without setting it visually in the editor. In the absence of a unit stance value, it will use the 3den editor dialog stance value. Keep in mind "AUTO" value is different from "UP"/standing in the editor. Unit stances will take precedent over a group stance value, so you can have a group set to `"stance", "MIDDLE"` while a unit can have `"stance", "UP"` which will make the unit with the stance value standing while the rest of the units in the group will be kneeling.
+
+```sqf
+[this, "stance", "MIDDLE"] call PZAI_fnc_setInit;
 ```
 
 
