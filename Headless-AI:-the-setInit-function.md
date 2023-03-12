@@ -20,6 +20,14 @@ The first parameter of the setInit function will always be `this` which will ref
 
 Having it broken up via setting names and setting values allows mission makers to simply input the values they want without having to worry about parameter order. All that is needed is the right setting name and an appropriate value.
 
+## Setting Item Inits
+
+Setting an init on an item will run the code after the item spawns in. Normally an init block will have the magic variable `this` that will refer to the item, but this is not accessible in the setInit init value. Instead, we use `_this`. Init blocks are set with a code value `{ /*CODE*/ }`
+
+```sqf
+[this, "init", { hint format ["spawned %1 object and ran the init!", _this] }] call PZAI_fnc_setInit;
+```
+
 ## Setting group tasks
 
 Tasks are set by group init akin to other setInit function parameters. Please see [[tasks|Headless-AI:tasks]]
