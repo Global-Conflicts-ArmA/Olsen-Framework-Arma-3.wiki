@@ -5,7 +5,7 @@ The settings.hpp file contains small miscellaneous options.
 ```sqf
 removeDeadBodiesDisconnected = false; 
 ```
-removeDeadBodiesDisconneted set to false will stop the clean up script deleted disconnected players.
+removeDeadBodiesDisconneted set to false will stop the clean up script deleting disconnected players.
 
 ```sqf
 loadingscreen = ture;
