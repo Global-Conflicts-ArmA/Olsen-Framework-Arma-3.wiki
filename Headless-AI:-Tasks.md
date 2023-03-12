@@ -103,3 +103,41 @@ Bunker accuracy, spotting, and fire behaviour can be globally set in the `module
 ```sqf
 [this, "task", "BUNKER"] call PZAI_fnc_setInit
 ```
+
+### vehCargo
+
+Defines a group as cargo passengers for the vehicle they are synchronized with. This is typically used for deliberate assaults with transport vehicles like IFVs or Trucks. Target vehicle should crew which is also linked with Headless AI. 
+
+Target: GROUP
+Input: Boolean 
+
+Ensure that the crew is synced to a gamelogic, their vehicle is synced to a gamelogic, and the crew and vehicle are synced. Then, ensure your cargo group is synced to the game logic, and to the vehicle that will be carrying them. At this point, place them inside of their carrying vehicle.
+
+#### Examples
+```sqf
+[this, "vehCargo", true] call PZAI_fnc_setInit;
+```
+
+### DROPOFF
+
+Instructs a vehicle to disembark assigned passenger units at the defined location. Will NOT disembark crewmembers from the vehicle.
+
+Target: GROUP
+Input: taskpos Position, , taskCompRadius ### (optional)
+
+#### Examples
+```sqf
+[this, "task", "DROPOFF", "taskPos", getpos town_qrf_1_assault, "taskCompRadius", 250] call PZAI_fnc_setInit;
+```
+
+##Task Modifiers
+### taskCompRadius
+
+Defines the radius by which a task may be completed. For example, when a unit with a dropoff order intersects the circumference of the circle with the given radius, the order will be considered complete.
+
+Inputs: Integer
+
+#### Examples
+```sqf
+[this, "task", "DROPOFF", "taskPos", getpos town_qrf_1_assault, "taskCompRadius", 250] call PZAI_fnc_setInit;
+```
