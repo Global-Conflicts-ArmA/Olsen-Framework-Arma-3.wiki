@@ -141,3 +141,13 @@ Inputs: Integer
 ```sqf
 [this, "task", "DROPOFF", "taskPos", getpos town_qrf_1_assault, "taskCompRadius", 250] call PZAI_fnc_setInit;
 ```
+
+### taskPos
+Used for tasks which require a positional modifier. 
+
+Inputs: Position
+
+#### Examples
+```sqf
+[this, "task", "DROPOFF", "taskPos", getpos town_qrf_1_assault, ] call PZAI_fnc_setInit;
+```
