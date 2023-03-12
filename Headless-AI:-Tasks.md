@@ -123,11 +123,11 @@ Ensure that the crew is synced to a gamelogic, their vehicle is synced to a game
 Instructs a vehicle to disembark assigned passenger units at the defined location. Will NOT disembark crewmembers from the vehicle.
 
 Target: GROUP
-Input: taskpos Position, , taskCompRadius ### (optional)
+Input: taskpos Position,
 
 #### Examples
 ```sqf
-[this, "task", "DROPOFF", "taskPos", getpos town_qrf_1_assault, "taskCompRadius", 250] call PZAI_fnc_setInit;
+[this, "task", "DROPOFF", "taskPos", getpos town_qrf_1_assault] call PZAI_fnc_setInit;
 ```
 
 ##Task Modifiers
