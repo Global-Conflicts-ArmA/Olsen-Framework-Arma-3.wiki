@@ -7,6 +7,8 @@ The Headless AI module aims to do two things:
 
 For a basic use introduction, see [[this page|Headless-AI:-Basic-Use]].
 
+For information about the setInit function, see [[setInit|Headless-AI:setInit]].
+
 For information about AI tasks and missions, see [[tasks|Headless-AI:Tasks]].
 
 For information about general settings, see [[main settings|Headless-AI:Main-Settings]].
