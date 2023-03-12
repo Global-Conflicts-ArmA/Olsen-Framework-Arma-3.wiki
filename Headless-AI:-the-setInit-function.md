@@ -30,7 +30,7 @@ Setting an init on an item will run the code after the item spawns in. Normally 
 
 ## Setting group tasks
 
-Tasks are set by group init akin to other setInit function parameters. Please see [[tasks|Headless-AI:tasks]]
+Tasks are set by group init akin to other setInit function parameters. Please see [[tasks|Headless-AI:-tasks]]
 
 ## Setting group IDs
 
