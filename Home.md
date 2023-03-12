@@ -13,9 +13,9 @@ The following features are currently hard coded into the framework so you will h
 * [[End Screen]]
 * [[End Conditions|end-Conditions]]
 * [[Spectating|Spectator]]
-* [[Briefing]]
-* [[Infantry Custom Gear|gear.sqf]]
-* [[Vehicle Custom Gear|vehGear.sqf]]
+* [[Briefing|briefings]]
+* [[Infantry Custom Gear|loadouts]]
+* [[Vehicle Custom Gear|vehGearSettings.sqf]]
 * [[Time-Limit|settings.sqf]]
 
 # Using the Framework
