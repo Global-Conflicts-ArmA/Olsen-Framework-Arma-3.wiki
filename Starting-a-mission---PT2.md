@@ -72,6 +72,8 @@ In the control tab:
 
 In the virtual Spectator tab:  
 Here you can tick or untick any of these optionally, although typically ticking all is applicable.  
+![spectatormodule](https://user-images.githubusercontent.com/4511118/224817112-0ca0900e-ad4d-4147-b17b-5e792de78090.png)  
+
 ### **NEXT PAGE :arrow_forward: - [[Building your mission PT1|Building-your-first-mission-PT1]]**
 
 
