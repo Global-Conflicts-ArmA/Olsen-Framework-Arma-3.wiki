@@ -1,4 +1,4 @@
-# Starting your first mission
+# Starting your first mission PT1
 
 So you've got yourself a concept, you've reviewed it, and now believe you're ready to delve into actually creating your first mission.. So lets go!
 
@@ -28,6 +28,6 @@ https://user-images.githubusercontent.com/4511118/224690449-2814923b-832e-4b3f-8
 
 At this point you've now mounted and enabled the Framework into your mission. 
 
-
+NEXT PAGE ▶️ - [STARTING A MISSION](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Starting-a-mission)
 
    
