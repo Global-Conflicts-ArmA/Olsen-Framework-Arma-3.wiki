@@ -3,7 +3,8 @@
 [[Starting a mission PT1|Starting-a-mission---PT1]]  
 [[Starting a mission PT2|Starting-a-mission---PT2]]  
 
-## Beginner :blue_book:
+## Beginner :blue_book:  
+[[Building your first mission PT1|Building your first mission PT1]]  
 
 ## Intermediate 📙 
 
