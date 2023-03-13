@@ -24,6 +24,7 @@ class west {
 * ```TELEPORT``` - Allows the client to teleport to their squad.  
 * ```TRANSPORT``` - Allows the client to request transport. 
 * ```DENY``` - Stops clients joining the side/team by putting them into spectator if a user joins said side/team.  
+
 ```distance``` - The distance from the spawn point in which the clients JIP option is available.  
 ```spawnDistance``` -  
 ```spawnLocation``` -  
