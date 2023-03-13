@@ -19,9 +19,12 @@ The following features are currently hard coded into the framework so you will h
 * [[Time-Limit|settings.sqf]]
 
 # Using the Framework
-### Mission making guides - In order of precedence 
-[[Making your first mission|Making your first mission]]  
+### Mission making guides - In order of precedence  
 [[Foundations of mission making|Foundations of mission making]]
+
+
+
+[[Making your first mission|Making your first mission]] 
 
 Utilizing the framework to make a mission consists of:
 - editing the `modules/modules.sqf` file to include the modules you wish to use in your mission
