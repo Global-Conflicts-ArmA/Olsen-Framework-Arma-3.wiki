@@ -6,7 +6,7 @@ We want to edit basic details of the mission such as name and author. To do this
 
 ```Title``` - The name of your mission, the same as the mission file we created in PT1, but with spaces instead of underscores ```_```, and also your mission version at the end.  
 ```Author``` - The name of the mission maker(s).  
-```Picture``` - Leave this blank, we'll come to this in a little bit.   
+```Picture``` - Leave this blank.  
 ```Text``` - Shows a short description of the mission in the mission selection screen, add your mission description here.  
 ```Require DLC``` - Untick this box.
 
