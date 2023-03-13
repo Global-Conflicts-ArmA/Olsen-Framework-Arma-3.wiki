@@ -38,7 +38,7 @@ This is a list of all the currently available framework modules.
 * [[AI Drivers|AI drivers]]
 * [[Anti ND|Anti ND]]
 * [[JIP|JIP]]
-* Self Actions
+* [[Self Actions|Self actions]]
 * Weapon Helper
 
 ### Remaining modules:
