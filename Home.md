@@ -22,14 +22,6 @@ The following features are currently hard coded into the framework so you will h
 ### [[Mission making guides|Mission making guides]]  
 ### Framework guides
 
-[[Making your first mission|Making your first mission]] 
-
-Utilizing the framework to make a mission consists of:
-- editing the `modules/modules.sqf` file to include the modules you wish to use in your mission
-- customizing the module settings by editing the `modules/<module name>/settings.sqf` file for each module
-- customizing the main missions settings and briefings by editing the files within the customization folder
-- creating the mission inside the editor
-
 # Framework structure
 An overall overview of the file structure in the framework, also being an index into the framework.
 * [[core|core]]
@@ -37,7 +29,7 @@ An overall overview of the file structure in the framework, also being an index 
 * [[modules|Modules]]
 * [description.ext](https://community.bistudio.com/wiki/Description.ext)
 
-# Current modules
+# Current modules  
 This is a list of all the currently available framework modules.
 
 ### Modules that are ON by default:
