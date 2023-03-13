@@ -6,7 +6,8 @@ We highly recommend using a code editor like [**Notepad++**](http://notepad-plus
 As an alternative you can also use [**Atom**](https://atom.io/), it also has [**a plugin**](https://atom.io/packages/language-arma-atom) for SQF syntax highlighting with snippets and [**a linter**](https://atom.io/packages/linter-sqf).
 
 ## Important Note
-The ArmA 3 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the [**issue tracker**](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/issues) and let us make a framework compatible module, so that **others can benefit** from the feature.
+The ArmA 3 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the [**issue tracker**](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/issues) and let us make a framework compatible module, so that **others can benefit** from the feature.  
+This also includes if you wish to request documentation about something related to the framework.
 
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
