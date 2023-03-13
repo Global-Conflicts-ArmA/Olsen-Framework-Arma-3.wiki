@@ -20,7 +20,7 @@ The following features are currently hard coded into the framework so you will h
 
 # Using the Framework
 ### Mission making guides  
-[[Making your first mission|Making your first mission]]
+[[Making your first mission|Making your first mission]]  
 [[Foundations of mission making|Foundations of mission making]]
 
 Utilizing the framework to make a mission consists of:
