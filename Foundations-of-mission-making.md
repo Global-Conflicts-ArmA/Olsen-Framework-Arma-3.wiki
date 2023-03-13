@@ -1,6 +1,6 @@
 # Introduction to mission making
 
-So you've taken the leap and want to make missions, but where do you start?  
+So you've taken the leap and want to make missions, but where do you start :question:  
 At a glance mission making can seem complex and confusing with alot of working parts in-game and out-of-game, but that's why with these guides we'll aim to get you started on the long path which is mission making.
 
 ## Tools
