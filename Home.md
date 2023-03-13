@@ -18,11 +18,8 @@ The following features are currently hard coded into the framework so you will h
 * [[Vehicle Custom Gear|vehGearSettings.sqf]]
 * [[Time-Limit|settings.sqf]]
 
-# Framework and mission introduction 
-### Mission making guides
-[[Foundations of mission making|Foundations of mission making]]  
-[[Starting a mission PT1|Starting-a-mission---PT1]]  
-[[Starting a mission PT2|Starting-a-mission---PT2]]  
+# Framework and mission guides
+### [[Mission making guides|Mission making guides]]  
 ### Framework guides
 
 [[Making your first mission|Making your first mission]] 
