@@ -34,7 +34,7 @@ An overall overview of the file structure in the framework, also being an index 
 This is a list of all the currently available framework modules.
 
 ### Modules that are ON by default:
-* ACRE Setup
+* [[ACRE Setup|ACRE setup]]
 * AI Drivers
 * Anti ND
 * JIP
@@ -78,7 +78,7 @@ This is a list of all the currently available framework modules.
 * Setup Timer
 * [[Snow|Snow]]
 * Start In Parachute
-* Start On Team Color
+* [[Start On Team Color|Start on team colour]]
 * Start Text
 * Task Control
 * Tracking Markers
