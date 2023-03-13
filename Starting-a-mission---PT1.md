@@ -1,5 +1,3 @@
-# Starting your first mission PT1
-
 So you've got yourself a concept, you've reviewed it, and now believe you're ready to delve into actually creating your first mission.. So lets go!
 
 ## Creating mission file & adding the Framework
