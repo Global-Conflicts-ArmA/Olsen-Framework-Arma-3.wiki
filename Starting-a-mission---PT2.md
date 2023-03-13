@@ -42,7 +42,7 @@ Decimal points are supported, so you can create ratios like ```1.7:3:0.5```
 
 ### Headless Client  
 All missions need a Headless Client module.
-1. On the right side of the editor, click the ![1icon](https://user-images.githubusercontent.com/4511118/224704841-9d5b0885-06e3-40d5-bc02-14aca8f1d3c3.png) icon, follow by the ![2icon](https://user-images.githubusercontent.com/4511118/224705357-cda1dc2e-5225-4173-b5c9-5992b237daa2.png) icon.  
+1. On the right side of the editor, click the ![1icon](https://user-images.githubusercontent.com/4511118/224704841-9d5b0885-06e3-40d5-bc02-14aca8f1d3c3.png) icon, followed by the ![2icon](https://user-images.githubusercontent.com/4511118/224705357-cda1dc2e-5225-4173-b5c9-5992b237daa2.png) icon.  
 2. In the search bar, type ```headless client```, under virtual Entities click the headless client module and place it into your world/map.  
 
 https://user-images.githubusercontent.com/4511118/224704484-56a1292d-d537-4cbd-b55f-99325b5b143e.mp4
@@ -58,7 +58,7 @@ https://user-images.githubusercontent.com/4511118/224704484-56a1292d-d537-4cbd-b
 
 Lets say you created and placed all playable units for clients to connect to, you were set on the number and player limit for the mission, but still wanted clients to connect and at least be able to spectate, this is where the Spectator module comes in to play.
 
-1. On the right side of the editor, click the ![1icon](https://user-images.githubusercontent.com/4511118/224704841-9d5b0885-06e3-40d5-bc02-14aca8f1d3c3.png) icon, follow by the ![2icon](https://user-images.githubusercontent.com/4511118/224705357-cda1dc2e-5225-4173-b5c9-5992b237daa2.png) icon.  
+1. On the right side of the editor, click the ![1icon](https://user-images.githubusercontent.com/4511118/224704841-9d5b0885-06e3-40d5-bc02-14aca8f1d3c3.png) icon, followed by the ![2icon](https://user-images.githubusercontent.com/4511118/224705357-cda1dc2e-5225-4173-b5c9-5992b237daa2.png) icon.  
 2. In the search bar, type ```virtual spectator```, under virtual Entities click the spectator module and place it into your world/map.
 
 https://user-images.githubusercontent.com/4511118/224708244-187b5a02-d9f4-4063-a4d0-0e72e7118832.mp4
