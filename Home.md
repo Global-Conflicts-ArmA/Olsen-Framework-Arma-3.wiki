@@ -39,7 +39,7 @@ This is a list of all the currently available framework modules.
 * [[Anti ND|Anti ND]]
 * [[JIP|JIP]]
 * [[Self Actions|Self actions]]
-* Weapon Helper
+* [[Weapon Helper|Weapon helper]]
 
 ### Remaining modules:
 * A3 Endscreen
