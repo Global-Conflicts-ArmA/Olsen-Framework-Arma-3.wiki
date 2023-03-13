@@ -71,8 +71,7 @@ In the control tab:
 ```Role Description``` - Put ```Spectator``` in this field.  
 
 In the virtual Spectator tab:  
-Here you can tick or untick any of these optionally, although typically ticking all is applicable. 
-
+Here you can tick or untick any of these optionally, although typically ticking all is applicable.  
 ### **NEXT PAGE :arrow_forward: - [[Building your mission PT1|Building-your-first-mission-PT1]]**
 
 
