@@ -28,7 +28,7 @@ When creating a mission concept there's many many factors to take into considera
 10. Performance and optimization.
 11. Is the mission overall fun - As that's the ultimate goal.
 
-A good concept is subjective.
+A good concept is subjective.  
 Each person, whether they be a mission maker or not will have their own opioion on what is a "good" concept. You can't please everyone... So as a mission makers, it's about finding that sweet middle ground where things are fair, balanced, realistic, make sense, and is fun.  
 One thing a mission maker should do is always listen to feedback of any degree. 
 
