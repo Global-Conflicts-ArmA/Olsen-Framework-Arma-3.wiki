@@ -37,7 +37,7 @@ This is a list of all the currently available framework modules.
 * [[ACRE Setup|ACRE setup]]
 * [[AI Drivers|AI drivers]]
 * [[Anti ND|Anti ND]]
-* JIP
+* [[JIP|JIP]]
 * Self Actions
 * Weapon Helper
 
