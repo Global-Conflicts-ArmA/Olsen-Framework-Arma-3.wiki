@@ -19,6 +19,8 @@ The following features are currently hard coded into the framework so you will h
 * [[Time-Limit|settings.sqf]]
 
 # Using the Framework
+### Mission making guides  
+
 See the ***[[Making your first mission|Making your first mission]]*** page for a guide to create your first mission.  
 [[Foundations of mission making|Foundations of mission making]]
 
