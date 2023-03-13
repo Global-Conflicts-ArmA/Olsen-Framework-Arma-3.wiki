@@ -35,7 +35,7 @@ This is a list of all the currently available framework modules.
 
 ### Modules that are ON by default:
 * [[ACRE Setup|ACRE setup]]
-* AI Drivers
+* [[AI Drivers|AI drivers]]
 * Anti ND
 * JIP
 * Self Actions
