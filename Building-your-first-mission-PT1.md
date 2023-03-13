@@ -15,7 +15,7 @@ Double click on a unit and in the ```type``` tab you'll find a list of other uni
 ![rolelist](https://user-images.githubusercontent.com/4511118/224733379-efda578f-083f-4f05-84f7-71de3c9bc20e.png)
 
 
-In the example below we will be creating a HQ squad, which will consist of a Platoon Commander, Platoon Sergeant, RTO, and a Medic.  - Either copy of follow along with your own ORBAT.  
+In the example below we will be creating a HQ squad, which will consist of a Platoon Commander, Platoon Sergeant, RTO, and a Medic.  - Either copy or follow along with your own ORBAT.  
 1. Place your units down like so  
 
 ![hqsquad](https://user-images.githubusercontent.com/4511118/224735840-a9d50986-a70b-4388-9f67-4f3fd08da451.png)
