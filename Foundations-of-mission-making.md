@@ -37,4 +37,4 @@ As a mission makers, there is always room for improvement.
 You should be constantly scrutinising your own work, trying to find flaws in your own concept/mission, seeing how it could be picked apart by a users, how parts could be abused and/or game'd.  
 Throughout your time building the mission, always subject your content to change, never set everything in stone from the start, and be ready to take your concept back to the drawing board if problems arise.
 
-**NEXT PAGE - [[STARTING A MISSION|Starting a mission]]**
+### **NEXT PAGE :arrow_forward: - [[STARTING A MISSION|Starting a mission]]**
