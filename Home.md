@@ -20,9 +20,9 @@ The following features are currently hard coded into the framework so you will h
 
 # Framework and mission introduction 
 ### Mission making guides
-[[Foundations of mission making|Foundations of mission making]]
-[[Starting a mission PT1|Starting a mission PT1]]
-[[Starting a mission PT2|Starting a mission PT2]]
+[[Foundations of mission making|Foundations of mission making]]  
+[[Starting a mission PT1|Starting-a-mission---PT1]]  
+[[Starting a mission PT2|Starting-a-mission---PT2]]  
 ### Framework guides
 
 [[Making your first mission|Making your first mission]] 
