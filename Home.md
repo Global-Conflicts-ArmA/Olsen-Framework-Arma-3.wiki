@@ -21,7 +21,7 @@ The following features are currently hard coded into the framework so you will h
 
 # Framework and mission guides
 ### [[Mission making guides|Mission making guides]]  
-### Framework guides
+### [[Framework guides|Framework guides]]
 
 # Framework structure
 An overall overview of the file structure in the framework, also being an index into the framework.
