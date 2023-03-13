@@ -102,6 +102,8 @@ This is useful for visually identifying fireteams quickly.
 ```  
 ![HUD](https://user-images.githubusercontent.com/4511118/224768933-6e849d33-79e8-4037-82af-30eb8ead6ee2.png)
 
+### **NEXT PAGE :arrow_forward: - [[Building your mission PT2|Building-your-first-mission-PT2]]**
+
 
 
 
