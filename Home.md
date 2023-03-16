@@ -57,6 +57,7 @@ This is a list of all the currently available framework modules.
 * Billboards
 * Call Mission
 * Capture Zone
+* [[CTAB settings|CTAB settings]]
 * [[Clicker|Clicker]]
 * Cover Map
 * Currency
