@@ -19,9 +19,10 @@ The following features are currently hard coded into the framework so you will h
 * [[Vehicle Custom Gear|vehGearSettings.sqf]]
 * [[Time-Limit|settings.sqf]]
 
-# Framework, mission guides, and tips n tricks
+# Guides and tips
 ### [[Mission making guides|Mission making guides]]  
-### [[Framework guides|Framework guides]]
+### [[Framework guides|Framework guides]]  
+### [[Tips & Tricks|Tips & Tricks]]
 
 # Framework structure
 An overall overview of the file structure in the framework, also being an index into the framework.
