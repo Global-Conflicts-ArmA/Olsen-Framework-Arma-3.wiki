@@ -7,7 +7,7 @@ This would be unrealistic to have a BMP-1 for example with a device from 2010.
 
 ## Usage
 
-``sqf
+```sqf
 GVAR(HAS_FBCB2) = [];
 ```
 
