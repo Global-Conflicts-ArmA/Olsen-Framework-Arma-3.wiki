@@ -4,7 +4,7 @@ This page contains a selection of various end conditions to assist you with crea
 End conditions can be very-very expansive and in theory can have almost anything work so long as you can program it.  
 
 ## Conditions 
-1. Ends the mission when a certain side has reach a casualty % of the overall team.  
+**1.** Ends the mission when a certain side has reach a casualty % of the overall team.  
 ```sqf
 private _westCasualty = "USMC" call FUNC(CasualtyPercentage);
 ```   
@@ -15,7 +15,8 @@ if (_westCasualty >= 50) exitWith {
 ```  
 * ```"USMC"``` - Change this to the team name in [[serverSettings.sqf|serverSettings.sqf]] that you wish the end condition to check for.
 
-2. Ends the mission when a % of the ALIVE players on a team reach an extraction zone.  
+
+**2.** Ends the mission when a % of the ALIVE players on a team reach an extraction zone.  
 ```sqf
 _resForce = allUnits select {side _x == west}; 
 _resAlive = _resForce select {_x call FNC_alive}; 
