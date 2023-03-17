@@ -15,7 +15,7 @@ if (_westCasualty >= 50) exitWith {
 };
 ```  
 * ```"USMC"``` - Change this to the team name in [[serverSettings.sqf|serverSettings.sqf]] that you wish the end condition to check for.
-
+* ```_westCasualty >= 50``` - Change ```50``` to the % of casualties you wish the team to sustain to trigger the end condition.
 
 ### % of alive extracted
 Ends the mission when a % of the ALIVE players on a team reach an extraction zone.  
