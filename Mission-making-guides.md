@@ -9,3 +9,6 @@
 ## Intermediate 📙 
 
 ## Advanced 📕 
+
+## Miscellaneous  
+[[End condition examples|End condition examples]] 
