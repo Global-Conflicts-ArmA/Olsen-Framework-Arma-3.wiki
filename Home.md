@@ -73,6 +73,7 @@ This is a list of all the currently available framework modules.
 * In Game Brief
 * Knock Down
 * Marker Control
+* Notes
 * [[Paraflare|ParaFlare]]
 * Rank Icons
 * Remove Map
@@ -80,6 +81,7 @@ This is a list of all the currently available framework modules.
 * Setup Timer
 * [[Snow|Snow]]
 * Start In Parachute
+* Start In Vehicle
 * [[Start On Team Color|Start on team colour]]
 * Start Text
 * Task Control
