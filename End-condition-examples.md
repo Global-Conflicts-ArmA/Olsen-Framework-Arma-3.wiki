@@ -39,4 +39,30 @@ if (!alive HVT) exitWith {
 };
 ```
 * ```!alive HVT``` - Change ```HVT``` to the variable of the object, player, or vehicle you want to check for being dead/destroyed.
+### &&
+[&&](https://community.bistudio.com/wiki/a_&&_b) - This allows you to combined several end conditions together.  
+ ```&&``` simply means "and", i.e condition A and B.   
+You can see an example below.
+```sqf
+if (!alive CACHE1 && (count _resArea > (count _resAlive * 0.2))) exitWith {
+    "USMC VICTORY!<br />The USMC platoon has managed to kill the HVT and extract, well done!" call FUNC(EndMission);
+};
+```
+* In theory you could do a continues call with && between each condition and create a long line of conditions that ALL have to be met to trigger the end mission.  
+### ||
+[||](https://community.bistudio.com/wiki/a_or_b) - This allows you to select either/or conditions.  
+```||``` simply mean "either/or", i.e Either condition A or condition B.  
+You can see an example below.  
+```sqf
+_resForce = allUnits select {side _x == west};
+_resAlive = _resForce select {_x call FNC_alive};
+_resArea = _resForce select {_x inArea "evac1" || _x inArea "evac2"};
 
+if ( (count _resArea > (count _resAlive * 0.4) ) ) exitWith {
+
+   "USMC VICTORY!<br/>The US has managed to extract 40% of their overall forces. Well done." call FUNC(EndMission);
+
+};
+```  
+You can see we have two extraction zones here ```{_x inArea "evac1" || _x inArea "evac2"}```, named ```evac1``` and ```evac2```.  
+This condition is checking to see if 40% of the ALIVE players on WEST/BLUFOR are in either EVAC1 marker or EVAC2 marker.  
