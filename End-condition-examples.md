@@ -30,6 +30,13 @@ if ((count _resArea > (count _resAlive * 0.2))) exitWith {
 ```  
 * ```side _x == west``` - ```west``` is the team that is counted, can be either ```west```, ```east```, ```resistance```, ```civilian```
 * ```_x inArea "extract"``` - ```extract``` is the variable name of the area marker you placed that is the extraction zone you wish to count the players in.  
-* ```count _resAlive * 0.2``` - ```0.2``` is the % of ALIVE players needed in the extraction zone. Value ranges from 0.01 - 1 with 0.01 being 1% and 1 being 100%. 
-
+* ```count _resAlive * 0.2``` - ```0.2``` is the % of ALIVE players needed in the extraction zone. Value ranges from 0.01 - 1 with 0.01 being 1% and 1 being 100%.  
+### Is X alive  
+This ends the mission when a certain object, player, or vehicle is dead/destroyed.  
+```sqf
+if (!alive HVT) exitWith {
+    "USMC VICTORY!<br />The USMC platoon has managed to kill the HVT, well done!" call FUNC(EndMission);
+};
+```
+* ```!alive HVT``` - Change ```HVT``` to the variable of the object, player, or vehicle you want to check for being dead/destroyed.
 
