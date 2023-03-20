@@ -5,8 +5,8 @@ Vehicles have their own settings so air assets can pass in and out.
 ## Usage  
 1. Go to modules>module.sqf and enable the AO_limit module.  
 2. Place an area marker down and give it a variable.
-2. Go to modules>AO_limit>settings.sqf  
-
+3. Go to modules>AO_limit>settings.sqf  
+4. Add the following line below  
 ```sqf
 [blufor, "marker_setup"] call FUNC(addAOMarker);
 ```  
