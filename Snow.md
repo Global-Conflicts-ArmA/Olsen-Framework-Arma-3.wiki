@@ -4,7 +4,7 @@ The snow module generates snow and cold breathing effects. Includes effects for 
 
 
 ## Usage  
-1. Go to modules>module.sqf and enable snow module.
+1. Go to modules>module.sqf and enable the snow module.
 2. Go to modules>snow>settings.sqf  
 ```sqf
 // Enables the snowfall feature
