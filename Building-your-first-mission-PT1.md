@@ -58,15 +58,15 @@ In the multiplayer lobby screen, your ORBAT/role-sheet should look something lik
 ![role4blufor](https://user-images.githubusercontent.com/4511118/224752203-70b48372-d116-4984-924b-3965e88cae3f.png)
  * Note: The order of which unit you group to the leader first is the order of which the units will be displayed in the lobby screen.
 
-## Applying loadout & inits
+## Applying loadouts & inits
 
 ### Gear/Loadouts  
 It's time to give your dudes some gear, so they become lean, mean, and green :boom::gun:
 
 If you haven't created a custom loadout yet, head over to the [loadouts guide](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/loadouts) page and create one for yourself, or you can use one of the example loadouts.  
-For this example we'll be using the ```USMCRiflePlatoon.sqf``` loadout.
-
-1. In the units init place the following line 
+For this example we'll be using the ```USMCRiflePlatoon.sqf``` loadout.  
+1. Go to your [[loadouts.sqf|loadouts.sqf]] file in the [customize folder](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Customization) and remove the ```//``` before your line/loadout you wish to enable.  
+2. In the units init place the following line 
 ```sqf
 [this, "USMCRiflePlatoon_SL","HQ"] call FW_fnc_GearScript;
 ```  
