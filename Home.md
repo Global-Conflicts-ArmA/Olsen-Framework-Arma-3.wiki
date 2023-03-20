@@ -20,9 +20,9 @@ The following features are currently hard coded into the framework so you will h
 * [[Time-Limit|settings.sqf]]
 
 # Guides and tips
-### [[Mission making guides|Mission making guides]]  
-### [[Framework guides|Framework guides]]  
-### [[Tips & Tricks|Tips-and-tricks]]
+* [[Mission making guides|Mission making guides]]  
+* [[Framework guides|Framework guides]]  
+* [[Tips, Tricks, and links|Tips,-tricks,-and-Links]]
 
 # Framework structure
 An overall overview of the file structure in the framework, also being an index into the framework.
@@ -51,8 +51,8 @@ This is a list of all the currently available framework modules.
 * AI Tasks
 * Ambient Animation
 * Ambient Effects
-* AO Limit
-* AO Limit Soft
+* [[AO Limit|AO limit]]
+* [[AO Limit Soft|AO limit soft]]
 * Backpack On Chest
 * Billboards
 * Call Mission
