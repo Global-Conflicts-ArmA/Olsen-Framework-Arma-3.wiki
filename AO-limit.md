@@ -11,4 +11,4 @@ Vehicles have their own settings so air assets can pass in and out.
 [blufor, "marker_setup"] call FUNC(addAOMarker);
 ```  
 ```blufor``` - This is the side effected by the AO limit, this can be ```blufor```, ```opfor```, ```independent```, and ```civilian```.  
-```"marker_setup"``` - This is the variable of the marker you placed.
+```marker_setup``` - This is the variable of the marker you placed.
