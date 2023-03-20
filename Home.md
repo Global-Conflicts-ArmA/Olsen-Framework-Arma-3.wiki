@@ -77,7 +77,7 @@ This is a list of all the currently available framework modules.
 * [[Paraflare|ParaFlare]]
 * Rank Icons
 * Remove Map
-* Set Face
+* [[Set Face|Set face]]
 * Setup Timer
 * [[Snow|Snow]]
 * Start In Parachute
