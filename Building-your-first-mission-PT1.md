@@ -70,7 +70,7 @@ For this example we'll be using the ```USMCRiflePlatoon.sqf``` loadout.
 ```sqf
 [this, "USMCRiflePlatoon_SL","HQ"] call FW_fnc_GearScript;
 ```  
-The ```USMCRiflePlatoon_``` is what you defined your package as at the top of your chose loadout file.  This is how the framework know which file to call.  
+The ```USMCRiflePlatoon_``` is what you defined your package as at the top of your chosen loadout file.  This is how the framework know which file to call.  
 ![define](https://user-images.githubusercontent.com/4511118/224762143-44efdb94-7a42-4428-999f-3f03e9f3157c.png)  
 ```SL``` is the class/role within the USMCRiflePlatoon.sqf loadout file.  
 ![casepackage](https://user-images.githubusercontent.com/4511118/224762534-0b5ea8c6-e8d4-4758-8a4b-2e0c6079260c.png)  
