@@ -3,7 +3,9 @@
 The snow module generates snow and cold breathing effects. Includes effects for shivering, breathing, snow fall, and snow fog. 
 
 
-## Usage
+## Usage  
+1. Go to modules>module.sqf and enable snow module.
+2. Go to modules>snow>settings.sqf  
 ```sqf
 // Enables the snowfall feature
 GVAR(snowfall) = false;
