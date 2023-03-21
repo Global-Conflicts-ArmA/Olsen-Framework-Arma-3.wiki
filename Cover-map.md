@@ -25,7 +25,6 @@ private _AOMarkers = [
 * ```ColourGrey``` This is the colour of the cover map, you can find a list of colours below.  
 <html>
 <body>
-<!--StartFragment--><h1 style="color: rgb(0, 0, 0); margin: 1em 0px 0.25em; padding: 0px; overflow: hidden; border-bottom: 1px solid rgb(162, 169, 177); font-size: 1.8em; font-weight: normal; font-family: &quot;Linux Libertine&quot;, Georgia, Times, serif; line-height: 1.3; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="mw-headline" id="Marker_Color_Classes">Marker Color Classes</span></h1>
 
 Config Name | RGBA
 -- | --
