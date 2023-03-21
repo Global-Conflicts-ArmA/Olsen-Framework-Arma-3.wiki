@@ -5,8 +5,10 @@ While you can use handflares to throw and M203 flares, these are inventory parac
 
 ## Usage
 
-1. Enable the ParaFlare module in the module.sqf file.
-2. Add the flare(s) to your class/role in your chosen loadout file .
+
+1. Go to modules>modules.sqf and enable the paraflare module.
+2. Go to modules>paraFlare>settings.sqf  
+3. Add the flare(s) to your class/role in your chosen loadout file.
 
 **Loadout example:** `["FlareWhite_F", 1,"backpack"] call FUNC(AddItem);`
 
