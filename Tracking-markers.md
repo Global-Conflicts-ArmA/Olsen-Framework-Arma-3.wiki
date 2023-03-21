@@ -1,7 +1,6 @@
 ## Description  
 
-The setup_timer module allows for mission makers to restrict a certain side, and also certain selection of players to an area for X amount of time at the beginning of a mission.  The setup timer will visually display a count down timer and final seconds count down effect.  
-This is very useful for allowing defenders time to dig in before an attacking player team leaves spawn.  
+The tracking_markers module allows missions markers to selected certain markers they wish to track/follow the player on the map.
 
 ## Usage  
 1. Go to modules>module.sqf and enable the tracking_markers module.  
