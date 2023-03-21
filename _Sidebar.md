@@ -2,7 +2,8 @@
 ### [What is the GC Framework](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki) 
 ## Guides  
 ### [Mission Making Guides](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Mission-making-guides)  
-### [Framework Guides](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Mission-making-guides)
+### [Framework Guides](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Mission-making-guides)  
+### [Tips, Tricks, and Links](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Tips%2C-tricks%2C-and-Links)  
 ## Framework Structure
 ### [Customization](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Customization) 
 ### [Modules](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Modules) 
