@@ -7,6 +7,9 @@ This would be unrealistic to have a BMP-1 for example with a device from 2010.
 
 ## Usage
 
+1. Go to modules>modules.sqf and enable the CTAB_settings module.
+2. Go to modules>CTAB_settings>settings.sqf.
+
 ```sqf
 GVAR(HAS_FBCB2) = [];
 ```  
