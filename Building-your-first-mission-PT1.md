@@ -92,7 +92,7 @@ These lines allow you to set certain radios in the players inventory to a certai
 ### Start on team colour  
 If you want your players to start on a certain colour so they appear like so in the DUI HUD, then do the following:  
 1. Go to your mission directory>module>module.sqf open the file and uncomment the line which says ```//#include "start_on_team_color\root.sqf"``` by simply removing the ```//```, the start on team colour module will now be enabled.  
-2.  Open your units init and paste on of the following lines depending on which colours you want.  
+2.  Open your units init and paste one of the following lines depending on which colours you want.  
 This is useful for visually identifying fireteams quickly.
 ```sqf
 [this, "RED"] call FW_fnc_SOTC_SetTeamColor;
