@@ -1,6 +1,6 @@
 ## Description  
 
-The tracking_markers module allows missions markers to selected certain markers they wish to track/follow the player on the map.
+The tracking_markers module allows missions makers to select certain markers they wish to track/follow the player on the map.
 
 ## Usage  
 1. Go to modules>module.sqf and enable the tracking_markers module.  
