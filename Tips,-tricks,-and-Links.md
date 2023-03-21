@@ -13,3 +13,6 @@
 * [Arma 3 BI wiki - Code best practices](https://community.bistudio.com/wiki/Code_Best_Practices)
 * [Arma 3 BI wiki - Code optimisation ](https://community.bistudio.com/wiki/Code_Optimisation)
 * [Arma 3 BI wiki - Mission optimisation](https://community.bistudio.com/wiki/Mission_Optimisation)
+* [Arma 3 BI wikl - Initialization order](https://community.bistudio.com/wiki/Initialization_Order)
+* [Arma 3 BI wiki - Event handlers](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers)  
+* [Arma 3 BI wiki - Event scripts](https://community.bistudio.com/wiki/Event_Scripts)
