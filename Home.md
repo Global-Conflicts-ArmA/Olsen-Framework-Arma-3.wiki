@@ -53,7 +53,7 @@ This is a list of all the currently available framework modules.
 * Ambient Effects
 * [[AO Limit|AO limit]]
 * [[AO Limit Soft|AO limit soft]]
-* Backpack On Chest
+* [[Backpack On Chest|Backpack on chest]]
 * Billboards
 * Call Mission
 * Capture Zone
