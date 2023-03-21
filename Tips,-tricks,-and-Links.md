@@ -4,6 +4,8 @@
 
 ## Tricks
 
+* [VK Map markers](https://github.com/VKing6/vk_markers)
+
 ## Links
 
 * [Arma 3 BI wiki - Introduction to Arma scripting](https://community.bistudio.com/wiki/Introduction_to_Arma_Scripting)  
