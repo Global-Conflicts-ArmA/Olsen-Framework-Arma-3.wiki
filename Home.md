@@ -80,7 +80,7 @@ This is a list of all the currently available framework modules.
 * [[Set Face|Set face]]
 * [[Setup Timer|Setup timer]]
 * [[Snow|Snow]]
-* Start In Parachute
+* [[Start In Parachute|Start in parachute]]
 * Start In Vehicle
 * [[Start On Team Color|Start on team colour]]
 * Start Text
