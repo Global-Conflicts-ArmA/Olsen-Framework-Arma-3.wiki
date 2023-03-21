@@ -22,7 +22,7 @@ The following features are currently hard coded into the framework so you will h
 # Guides and tips
 * [[Mission making guides|Mission making guides]]  
 * [[Framework guides|Framework guides]]  
-* [[Tips, Tricks, and links|Tips,-tricks,-and-Links]]
+* [[Tips, tricks, and links|Tips,-tricks,-and-Links]]
 
 # Framework structure
 An overall overview of the file structure in the framework, also being an index into the framework.
