@@ -83,7 +83,7 @@ This is a list of all the currently available framework modules.
 * [[Start In Parachute|Start in parachute]]
 * Start In Vehicle
 * [[Start On Team Color|Start on team colour]]
-* Start Text
+* [[Start Text|Start text]]
 * Task Control
 * Tracking Markers
 * Vehicle Boost
