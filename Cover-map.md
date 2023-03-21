@@ -68,6 +68,7 @@ End result product using ```ColorRed```
 ![covermapexample](https://user-images.githubusercontent.com/4511118/226602494-a9130c4b-2f5b-4832-90d4-e76ec890959b.png)  
 
 ## Vanilla cover map module  
+### Usage  
 1. On the right side of the editor, click the ![1icon](https://user-images.githubusercontent.com/4511118/224704841-9d5b0885-06e3-40d5-bc02-14aca8f1d3c3.png) icon, followed by the ![modulesttabimage](https://user-images.githubusercontent.com/4511118/226604066-56ff3024-b151-41fd-95ef-41c295a4019f.png) icons.  
 2. In the search bar, type ```Cover map```. You'll see two tabs ```Mission maker framework``` and ```other```, place the cover map from the ```other``` tab.  
 3. Click the module you just placed on the map and scale it to the size you wish.  
