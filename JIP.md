@@ -2,7 +2,7 @@
 The Join in progress (JIP) module allows users to join the mission in progress.  
 
 ## Usage  
-1. Anti ND is turned on by default so you don't need to edit the modules.sqf files.  
+1. JIP is turned on by default so you don't need to edit the modules.sqf files.  
 2. Go to modules>jip>settings.hpp  
 
 In the settings.hpp file, you find 4 cases, ```west```, ```east```, ```independent```, ```civilian```   
