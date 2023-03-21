@@ -43,49 +43,49 @@ This is a list of all the currently available framework modules.
 * [[Weapon Helper|Weapon helper]]
 
 ### Remaining modules:
-* A3 Endscreen
-* ACE Medical
-* AI Behaviour
-* AI Link
-* AI Skill
-* AI Tasks
-* Ambient Animation
-* Ambient Effects
+* [[A3 Endscreen|A3 endscreen]]
+* [[ACE Medical|Ace medical]]
+* [[AI Behaviour|AI behaviour]]
+* [[AI Link|AI link]]
+* [[AI Skill|AI skills]]
+* [[AI Tasks|AI tasks]]
+* [[Ambient Animation|Amibent animation]]
+* [[Ambient Effects|Ambient effects]]
 * [[AO Limit|AO limit]]
 * [[AO Limit Soft|AO limit soft]]
 * [[Backpack On Chest|Backpack on chest]]
-* Billboards
-* Call Mission
-* Capture Zone
+* [[Billboards|Billboards]]
+* [[Call Mission|Call mission]]
+* [[Capture Zone|Capture zone]]
 * [[CTAB settings|CTAB settings]]
 * [[Clicker|Clicker]]
 * [[Cover Map|Cover map]]
-* Currency
-* CVC Check
-* Daylight
-* Env Parameters
-* Extract
-* Firemission
-* Gas
-* Grad Fortifications
+* [[Currency|Currency]]
+* [[CVC Check|CVC check]]
+* [[Daylight|Daylight]]
+* [[Env Parameters|Env parameters]]
+* [[Extract|Extract]]
+* [[Firemission|Firemission]]
+* [[Gas|Gas]]
+* [[Grad Fortifications|Grad fortifications]]
 * [[Headless AI|Headless-AI]]
-* Hostage
-* In Game Brief
-* Knock Down
-* Marker Control
-* Notes
+* [[Hostage|Hostage]]
+* [[In Game Brief|In game brief]]
+* [[Knock Down|Knock down]]
+* [[Marker Control|Marker control]]
+* [[Notes|Notes]]
 * [[Paraflare|ParaFlare]]
-* Rank Icons
-* Remove Map
+* [[Rank Icons|Rank icons]]
+* [[Remove Map|Remove map]]
 * [[Set Face|Set face]]
 * [[Setup Timer|Setup timer]]
 * [[Snow|Snow]]
 * [[Start In Parachute|Start in parachute]]
-* Start In Vehicle
+* [[Start In Vehicle|Start in vehicle]]
 * [[Start On Team Color|Start on team colour]]
 * [[Start Text|Start text]]
-* Task Control
-* Tracking Markers
+* [[Task Control|Task control]]
+* [[Tracking Markers|Tracking markers]]
 * [[Vehicle Boost|Vehicle boost]]
 
 ### Experimental modules:
