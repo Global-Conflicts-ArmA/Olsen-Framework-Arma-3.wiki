@@ -78,7 +78,7 @@ This is a list of all the currently available framework modules.
 * Rank Icons
 * Remove Map
 * [[Set Face|Set face]]
-* Setup Timer
+* [[Setup Timer|Setup timer]]
 * [[Snow|Snow]]
 * Start In Parachute
 * Start In Vehicle
