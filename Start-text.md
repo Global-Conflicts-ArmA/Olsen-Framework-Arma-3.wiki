@@ -1,6 +1,6 @@
 ## Description
 
-The start_text module allows mission makers to create a starting text in the bottom right hand corner of the screen at mission start, that displays custom text, date, and time. 
+The start_text module allows mission makers to create a starting text in the bottom right hand corner of the screen at mission start, that displays custom text, date, and time.  
 This is good for mission introductions, production value.
 
 ## Usage
