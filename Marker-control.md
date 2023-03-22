@@ -14,7 +14,7 @@ Below is an example of the code you'll place.
 ```sqf
 [blufor, "bluforMarkers", true] call FUNC(Addlayer);
 ```  
-```blufor``` - This is the side you wish to be able to see the marker. You can use sides ```blufor```, ```opfor```, ```indfor```, civilian```.  
+```blufor``` - This is the side you wish to be able to see the marker. You can use sides ```blufor```, ```opfor```, ```indfor```, ```civilian```.  
 ```bluforMarkers``` - The variable name of the marker you placed.  
 ```true``` - This is whether the marker will be deleted after briefing screen. Set ```true``` to delete or ```false``` to keep the marker.  
 
