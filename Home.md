@@ -81,7 +81,6 @@ This is a list of all the currently available framework modules.
 * [[Setup Timer|Setup timer]]
 * [[Snow|Snow]]
 * [[Start In Parachute|Start in parachute]]
-* [[Start In Vehicle|Start in vehicle]]
 * [[Start On Team Color|Start on team colour]]
 * [[Start Text|Start text]]
 * [[Task Control|Task control]]
