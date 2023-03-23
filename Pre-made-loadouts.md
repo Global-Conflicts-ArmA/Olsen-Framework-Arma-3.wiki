@@ -3,7 +3,7 @@ This page is a catalogue of various loadouts from different factions/nations and
 ## 2020+
 
 ## 2010-2019
-
+[fff](http://contentUploader.globalconlicts.net/loadouts/2010-2019/USMCRiflePlatoon2010.sqf)
 ## 2000-2009
 
 ## 1970-1999
