@@ -3,6 +3,8 @@ This page is a catalogue of various loadouts from different factions/nations and
 ## 2020+
 
 ## 2010-2019
+### United States  
+[USMCRiflePlatoon2010](ftp://contentUploader@51.79.99.90/loadouts/2010-2019/USMCRiflePlatoon2010.sqf) Made by: Jubxxjub
 
 ## 2000-2009
 
