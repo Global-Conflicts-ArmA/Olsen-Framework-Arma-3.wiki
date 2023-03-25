@@ -151,3 +151,20 @@ Inputs: Position
 ```sqf
 [this, "task", "DROPOFF", "taskPos", getpos town_qrf_1_assault, ] call PZAI_fnc_setInit;
 ```
+
+
+### Stance
+Forces infantry to maintain the given certain stance, even when being shot at
+
+Inputs: Stance String: 
+UP
+MIDDLE
+DOWN
+AUTO
+
+#### Examples
+````sqf
+[this, "stance", "UP"] call PZAI_FNC_setInit;
+// Or when making stationary units
+[this, "stance", "UP", "task", "stationary"] call PZAI_FNC_setInit;
+````
