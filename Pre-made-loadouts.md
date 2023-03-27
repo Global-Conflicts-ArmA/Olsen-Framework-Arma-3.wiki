@@ -4,7 +4,7 @@ You can find a [example loadout here](https://content.globalconflicts.net/Loadou
 ## 2020+
 
 ## 2010-2019
-* [[United States|United States loadouts]]
+* [[United States|United-States-loadouts-2010-2019]]
 * [[Canada|Canadian loadouts]]
 ## 2000-2009
 
