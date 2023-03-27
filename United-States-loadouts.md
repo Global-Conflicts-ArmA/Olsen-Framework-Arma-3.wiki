@@ -5,7 +5,7 @@
 ## 2000-2009
 
 ## 1970-1999
-* [US Army Air mobile platoon](https://content.globalconflicts.net/Loadouts/UKR2022RiflePlatoon.sqf) - Made by: Spitfire  
+* [US Army Air mobile platoon](https://content.globalconflicts.net/Loadouts/USArmy1970Airmobile.sqf - Made by: Spitfire  
 ## 1950-1969
 
 ## 1949 and before
