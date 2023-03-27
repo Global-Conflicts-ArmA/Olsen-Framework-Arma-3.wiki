@@ -7,5 +7,6 @@ You can find an [example loadout here](https://content.globalconflicts.net/Loado
 * [[United Kingdom|United Kingdom loadouts]]
 * [[Canada|Canadian-loadouts]]
 * [[Germany|Germany loadouts]]
+* [[Ukraine|Ukrainian loadouts]]
 * [[Militias and terrorist groups|Militias and terrorist groups loadouts]]
 * [[Other|Other Loadouts]]
