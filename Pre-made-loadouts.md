@@ -1,4 +1,5 @@
-This page is a catalogue of various loadouts from different factions/nations and eras/times submitted by our community members.
+This page is a catalogue of various loadouts from different factions/nations and eras/times submitted by our community members.  
+You can find an 
 
 ## 2020+
 
