@@ -1,0 +1,2 @@
+* [Canadian LAV Platoon - 2012 ](https://content.globalconflicts.net/Loadouts/CAF2012LavPlatoon.sqf) - Made by: Spitfire  
+* [Canadian JTF - 2012 ](https://content.globalconflicts.net/Loadouts/CAF2012jtf2.sqf) - Made by: Spitfire
