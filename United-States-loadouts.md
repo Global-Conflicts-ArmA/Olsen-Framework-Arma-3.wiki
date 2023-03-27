@@ -1,1 +1,1 @@
-[USMC Rifle Platoon - 2010](https://content.globalconflicts.net/Loadouts/USMCRiflePlatoon2010.sqf) - Made by: Jubxxjub  
+* [USMC Rifle Platoon - 2010](https://content.globalconflicts.net/Loadouts/USMCRiflePlatoon2010.sqf) - Made by: Jubxxjub  
