@@ -1,7 +1,7 @@
 ## 2020+
 
 ## 2010-2019
-
+* [Netherlands Motor Rifle Platoon](https://content.globalconflicts.net/Loadouts/Netherlands2019MotorRifles.sqf) - Made by: TacticalPrussian
 ## 2000-2009
 
 ## 1970-1999
