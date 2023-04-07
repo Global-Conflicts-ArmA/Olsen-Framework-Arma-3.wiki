@@ -2,7 +2,7 @@
 
 
 ## Beginner :blue_book:
- - Respawns  
+ - [[Respawns|Respawns]]  
 ## Intermediate 📙 
 
 ## Advanced 📕 
