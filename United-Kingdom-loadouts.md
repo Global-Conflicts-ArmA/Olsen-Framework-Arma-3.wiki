@@ -1,4 +1,5 @@
 ## 2020+
+* [BAF Light Infantry platoon](https://content.globalconflicts.net/Loadouts/BAF2022LightInfantry.sqf) - Made by: TheLocalPub
 
 ## 2010-2019
 
