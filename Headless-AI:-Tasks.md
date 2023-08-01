@@ -164,7 +164,7 @@ AUTO
 
 #### Examples
 ````sqf
-[this, "stance", "UP"] call PZAI_FNC_setInit;
+[this, "stance", "UP"] call PZAI_fnc_setInit;
 // Or when making stationary units
-[this, "stance", "UP", "task", "stationary"] call PZAI_FNC_setInit;
+[this, "stance", "UP", "task", "stationary"] call PZAI_fnc_setInit;
 ````
