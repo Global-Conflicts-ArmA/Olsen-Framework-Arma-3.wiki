@@ -6,7 +6,7 @@
 ## 2000-2009
 
 ## 1970-1999
-* [BAF SBS Troop](https://content.globalconflicts.net/Loadouts/BAF1980SBS.sqf) - Made by: TheLocalPub
+* [1980 BAF SBS Troop](https://content.globalconflicts.net/Loadouts/BAF1980SBS.sqf) - Made by: TheLocalPub
 
 ## 1950-1969
 
