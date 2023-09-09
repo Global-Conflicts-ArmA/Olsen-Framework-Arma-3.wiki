@@ -54,15 +54,15 @@ if (!alive CACHE1 && (count _resArea > (count _resAlive * 0.2))) exitWith {
 ```||``` simply mean "either/or", i.e Either condition A or condition B.  
 You can see an example below.  
 ```sqf
-_resForce = allUnits select {side _x == west};
-_resAlive = _resForce select {_x call FNC_alive};
-_resArea = _resForce select {_x inArea "evac1" || _x inArea "evac2"};
-
-if ( (count _resArea > (count _resAlive * 0.4) ) ) exitWith {
-
-   "USMC VICTORY!<br/>The US has managed to extract 40% of their overall forces. Well done." call FUNC(EndMission);
-
+private _aliveBlufor = units west select {_x call FUNC(isAlive)}; // we get all alive blufor
+if (_aliveBlufor isNotEqualTo []) then { // if there are some alive blufor left
+    private _bluforInArea = _aliveBlufor select {_x inArea "evac1" || _x inArea "evac2"}; // we get the alive blufor in evac1 or evac2 marker
+    if ( _bluforInArea isNotEqualTo [] &&
+        {count _bluforInArea >= count _aliveBlufor * 0.7} // we see if at least 70% of the alive blufor are in the area
+    ) exitWith {
+        "USMC VICTORY!<br/>USMC have successfully extracted." call FUNC(EndMission);
+    };
 };
 ```  
 You can see we have two extraction zones here ```{_x inArea "evac1" || _x inArea "evac2"}```, named ```evac1``` and ```evac2```.  
-This condition is checking to see if 40% of the ALIVE players on WEST/BLUFOR are in either EVAC1 marker or EVAC2 marker.  
+This condition is checking to see if 70% or more of the alive players on WEST/BLUFOR are in either EVAC1 marker or EVAC2 marker.  
