@@ -11,21 +11,23 @@ private _westCasualty = "USMC" call FUNC(CasualtyPercentage);
 ```   
 ```sqf
 if (_westCasualty >= 50) exitWith {
-	"VDV VICTORY<br />USMC has retreated due to casualties." call FUNC(EndMission);
+    "VDV VICTORY<br />USMC has retreated due to casualties." call FUNC(EndMission);
 };
 ```  
 * ```"USMC"``` - Change this to the team name in [[serverSettings.sqf|serverSettings.sqf]] that you wish the end condition to check for.
 * ```_westCasualty >= 50``` - Change ```50``` to the % of casualties you wish the team to sustain to trigger the end condition.
 
 ### % of alive extracted
-Ends the mission when a % of the ALIVE players on a team reach an extraction zone.  
+Ends the mission when a % of the alive players on a team reach an extraction zone.  
 ```sqf
-_resForce = allUnits select {side _x == west}; 
-_resAlive = _resForce select {_x call FNC_alive}; 
-_resArea = _resForce select {_x inArea "extract"};
-
-if ((count _resArea > (count _resAlive * 0.2))) exitWith {
-    "USMC VICTORY!<br />The platoon of US Marines managed to extract, well done!" call FUNC(EndMission);
+private _aliveBlufor = units west select {_x call FUNC(isAlive)}; // we get all alive blufor
+if (_aliveBlufor isNotEqualTo []) then { // if there are some alive blufor left
+    private _bluforInArea = _aliveBlufor select {_x inArea "evac1"}; // we get the alive blufor in evac1 marker
+    if ( _bluforInArea isNotEqualTo [] &&
+        {count _bluforInArea >= count _aliveBlufor * 0.7} // we see if at least 70% of the alive blufor are in the area
+    ) exitWith {
+        "USMC VICTORY!<br />The platoon of US Marines managed to extract, well done!" call FUNC(EndMission);
+    };
 };
 ```  
 * ```side _x == west``` - ```west``` is the team that is counted, can be either ```west```, ```east```, ```resistance```, ```civilian```
@@ -40,12 +42,12 @@ if (!alive HVT) exitWith {
 ```
 * ```!alive HVT``` - Change ```HVT``` to the variable of the object, player, or vehicle you want to check for being dead/destroyed.
 ### &&
-[&&](https://community.bistudio.com/wiki/a_&&_b) - This allows you to combined several end conditions together.  
+[&&](https://community.bistudio.com/wiki/a_&&_b) - This allows you to combine several end conditions together.  
  ```&&``` simply means "and", i.e condition A and B.   
 You can see an example below.
 ```sqf
-if (!alive CACHE1 && (count _resArea > (count _resAlive * 0.2))) exitWith {
-    "USMC VICTORY!<br />The USMC platoon has managed to kill the HVT and extract, well done!" call FUNC(EndMission);
+if (!alive CACHE1 && {!alive CACHE2}) exitWith {
+    "USMC VICTORY!<br />The USMC platoon has managed to destroy both caches, well done!" call FUNC(EndMission);
 };
 ```
 * In theory you could do a continues call with && between each condition and create a long line of conditions that ALL have to be met to trigger the end mission.  
