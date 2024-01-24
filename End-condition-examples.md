@@ -41,7 +41,7 @@ if (!alive HVT) exitWith {
 };
 ```
 * ```!alive HVT``` - Change ```HVT``` to the variable of the object, player, or vehicle you want to check for being dead/destroyed.
-### &&
+### && (and)
 [&&](https://community.bistudio.com/wiki/a_&&_b) - This allows you to combine several end conditions together.  
  ```&&``` simply means "and", i.e condition A and B.   
 You can see an example below.
@@ -51,7 +51,7 @@ if (!alive CACHE1 && {!alive CACHE2}) exitWith {
 };
 ```
 * In theory you could do a continues call with && between each condition and create a long line of conditions that ALL have to be met to trigger the end mission.  
-### ||
+### || (either/or)
 [||](https://community.bistudio.com/wiki/a_or_b) - This allows you to select either/or conditions.  
 ```||``` simply mean "either/or", i.e Either condition A or condition B.  
 You can see an example below.  
@@ -68,3 +68,35 @@ if (_aliveBlufor isNotEqualTo []) then { // if there are some alive blufor left
 ```  
 You can see we have two extraction zones here ```{_x inArea "evac1" || _x inArea "evac2"}```, named ```evac1``` and ```evac2```.  
 This condition is checking to see if 70% or more of the alive players on WEST/BLUFOR are in either EVAC1 marker or EVAC2 marker.  
+
+### Dead body/bodybag recovery
+With this, you can end a mission if a dead body within an ACE body bag has returned to the chosen marker.
+
+1. Place the following code into the postserverinit.sqf file within the init foldeer.
+```sqf
+ BodyBagEvent = ["ace_placedInBodyBag", 
+     {
+         params ["_target", "_bodyBag"];
+         //hint format ["BodyBag Event Fired! targetName= %1, _target = %2, _bodyBag = %3",(name _target),_target,_bodyBag];
+         if (_target isEqualTo HVT) then {
+         missionNamespace setVariable ["HVT_BodyBag", _bodyBag, true];
+        } else {
+        if (_target isEqualTo BODY) then {
+         missionNamespace setVariable ["BODY_BodyBag", _bodyBag, true];
+        };
+    };
+}] call CBA_fnc_addEventHandler;
+```
+
+Change ```HVT``` to the variable name of the person/AI of your person who will be body bagged. 
+
+
+2. Followed by in your end conditions:
+```sqf
+(!(isNull HVT_BodyBag) && {HVT_BodyBag inArea "extract"}) exitWith {
+    ["VICTORY<br/>main victory text here", "Soft ending text to display before the end screen<br/>A new line under the first soft end text...", 10] call FUNC(SoftEndMission);
+};
+```
+Change ```extract``` to the variable name of the extraction marker.
+
+
