@@ -1,0 +1,1 @@
+•[[Reveal all spawned mines to X side with map markers|Reveal all spawned mines to X side with map markers]]
