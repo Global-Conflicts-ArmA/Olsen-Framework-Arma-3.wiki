@@ -11,5 +11,5 @@
 ## Advanced 📕 
 
 ## Miscellaneous  
-[[Custom Scripts examples|Custom Scripts examples]] 
+[[Custom script examples|Custom script examples]]  
 [[End condition examples|End condition examples]] 
