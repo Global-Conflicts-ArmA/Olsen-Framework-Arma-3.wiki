@@ -5,7 +5,7 @@ A feature of the framework is allowing clients to respawn using tickets, per cli
 
 * In the editor, place a logic entity.  
 Go to the modules tab (f5), logic tab, and place the logic which has the little white eye icon, not the CBA one.  
-* Open the logic and in it's variable name, give it one of the following variables depending on which team you wish to spawn at the chosen logic, use either ```fw_west_respawn```, ```fw_east_respawn```, ```fw_guer_respawn```, ```fw_civ_respawn```  
+* Open the logic and in it's variable name, give it one of the following variables depending on which team you wish to spawn at the chosen logic, use either ```fw_west_respawn```, ```fw_east_respawn```, ```fw_ind_respawn```, ```fw_civ_respawn```  
 * Go to your [[serversettings.sqf|serverSettings.sqf]] file and locate ```respawnTickets = -1;```  
 This is the total amount of tickets a side has to respawn from, you can set this to ```-1``` for unlimited tickets on a side, but **NEVER** set it to 0.  
 You can also do wave respawns in which users will spawn but in a pre-made pen you placed, and after X amount of respawns the "pen" will release the users. Locate ```waveSize = 0;```, change 0 to how many users must respawn before the pen is released (see below).  
