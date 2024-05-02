@@ -1,6 +1,6 @@
 ## Tips
 
-* [[CTAB|CTAB]] - Get further details on script functions related to the CTAB mod.
+* [[CTAB|CTAB-settings]] - Get further details on script functions related to the CTAB mod, such as how to turn it off.
 
 ## Tricks
 
