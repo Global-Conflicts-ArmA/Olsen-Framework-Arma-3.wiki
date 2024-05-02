@@ -1,10 +1,11 @@
 ## Tips
 
-* [[CTAB|CTAB]]
+* [[CTAB|CTAB]] - Get further details on script functions related to the CTAB mod.
 
 ## Tricks
 
-* [VK Map markers](https://github.com/VKing6/vk_markers)
+* [VK Map markers](https://github.com/VKing6/vk_markers) - Learn how to place custom, very detailed, NATO markers via a script.
+* [Grads vehicle spawner](https://github.com/gruppe-adler/grad-vehicleSpawner) - Place a well made and detailed virtual vehicle spawner anywhere.
 
 ## Links
 
