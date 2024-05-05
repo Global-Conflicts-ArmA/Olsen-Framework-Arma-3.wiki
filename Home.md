@@ -20,9 +20,10 @@ The following features are currently hard coded into the framework so you will h
 * [[Time-Limit|settings.sqf]]
 
 # Guides, tips, scripts, and loadouts
-* [[Mission making guides and examples|Mission making guides]]  
+* [[Mission making guides|Mission making guides]]  
 * [[Framework guides|Framework guides]]  
-* [[Tips, tricks, and links|Tips,-tricks,-and-Links]]
+* [[Tips, scripts, and links|Tips,-tricks,-and-Links]]
+* [[End condition examples|End condition examples]] 
 * [[Loadouts|Pre-made loadouts]]
 
 # Framework structure
