@@ -8,6 +8,7 @@
 * [Grads vehicle spawner](https://github.com/gruppe-adler/grad-vehicleSpawner) - Place a well made and detailed virtual vehicle spawner anywhere.<br />
 * [[Reveal all spawned mines to X side with map markers|Reveal all spawned mines to X side with map markers]] <br />
 * [[Faster night or day cycles|Faster-night-or-day-cycles]]
+* [[Search for all icons and textures|Search for all icons and textures]]
 
 ## Links
 
