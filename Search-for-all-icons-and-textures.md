@@ -3,7 +3,7 @@
 3. Click on an icon to copy the path to your clipboard.
 * Since it uses [addonFiles](https://community.bistudio.com/wiki/addonFiles), icons fro﻿m .ebos cannot be viewed.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/PFDw6dw2VTo/0.jpg)](https://www.youtube.com/watch?v=PFDw6dw2VTo)
+[![Watch the example here](https://img.youtube.com/vi/PFDw6dw2VTo/0.jpg)](https://www.youtube.com/watch?v=PFDw6dw2VTo)
 
 ```sqf
 fn_iconViewer = {
