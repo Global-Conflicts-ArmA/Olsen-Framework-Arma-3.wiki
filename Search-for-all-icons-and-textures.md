@@ -1,4 +1,4 @@
-1. Run the script from the debug console.
+1. Run the script in the debug console.
 2. Use﻿ the search bar to search for specific icons.
 3. Click on an icon to copy the path to your clipboard.
 * Since it uses [addonFiles](https://community.bistudio.com/wiki/addonFiles), icons fro﻿m .ebos cannot be viewed.
