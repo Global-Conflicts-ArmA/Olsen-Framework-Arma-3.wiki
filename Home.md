@@ -22,7 +22,7 @@ The following features are currently hard coded into the framework so you will h
 # Guides, tips, scripts, and loadouts
 * [[Mission making guides|Mission making guides]]  
 * [[Framework guides|Framework guides]]  
-* [[Tips, scripts, and links|Tips,-tricks,-and-Links]]
+* [[Tips, scripts, and links|Tips,-Scripts,-and-Links]]
 * [[End condition examples|End condition examples]] 
 * [[Loadouts|Pre-made loadouts]]
 
