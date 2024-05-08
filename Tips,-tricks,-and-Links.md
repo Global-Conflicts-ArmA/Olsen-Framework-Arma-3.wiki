@@ -9,6 +9,7 @@
 * [[Reveal all spawned mines to X side with map markers|Reveal all spawned mines to X side with map markers]] <br />
 * [[Faster night or day cycles|Faster-night-or-day-cycles]]
 * [[Search for all icons and textures|Search for all icons and textures]]
+* [[Remove terrain/map text|Remove terrain/map text]]
 
 ## Links
 
