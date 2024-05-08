@@ -3,7 +3,7 @@
 ## Guides, tips, examples, and loadouts  
 ### [Mission Making Guides & Examples](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Mission-making-guides)  
 ### [Framework Guides](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Framework-guides)  
-### [Tips, Tricks, and Links](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Tips%2C-tricks%2C-and-Links) 
+### [Tips, Scripts, and Links](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Tips%2C-tricks%2C-and-Links) 
 ### [Pre-made loadouts](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Pre-made-loadouts)
 ## Framework Structure
 ### [Customization](https://github.com/Global-Conflicts-ArmA/Olsen-Framework-Arma-3/wiki/Customization) 
