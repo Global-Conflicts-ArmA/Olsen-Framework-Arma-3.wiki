@@ -4,12 +4,15 @@
 
 ## Scripts 
 
+
 * [VK Map markers](https://github.com/VKing6/vk_markers) - Learn how to place custom, very detailed, NATO markers via a script.
 * [Grads vehicle spawner](https://github.com/gruppe-adler/grad-vehicleSpawner) - Place a well made and detailed virtual vehicle spawner anywhere.<br />
+* [Clickable web/program links in briefing](https://forums.bohemia.net/forums/topic/229303-txu_infolinks-briefing-with-external-working-links/?_fromLogin=1) - Allow clients to click links in the briefing that can open webpages and even open teamspeak with params.
 * [[Reveal all spawned mines to X side with map markers|Reveal all spawned mines to X side with map markers]] <br />
 * [[Faster night or day cycles|Faster-night-or-day-cycles]]
 * [[Search for all icons and textures|Search for all icons and textures]]
 * [[Remove terrain/map text|Remove terrain/map text]]
+* [Clickable web/program links in briefing](https://github.com/VKing6/vk_markers)
 
 ## Links
 * [Ratio Calculator](https://starfox64.github.io/uo-calc/)  
