@@ -8,6 +8,7 @@
 * [VK Map markers](https://github.com/VKing6/vk_markers) - Learn how to place custom, very detailed, NATO markers via a script.
 * [Grads vehicle spawner](https://github.com/gruppe-adler/grad-vehicleSpawner) - Place a well made and detailed virtual vehicle spawner anywhere.<br />
 * [Clickable web/program links in briefing](https://forums.bohemia.net/forums/topic/229303-txu_infolinks-briefing-with-external-working-links/?_fromLogin=1) - Allow clients to click links in the briefing that can open webpages and even open teamspeak with params.
+* [Detcord mine clearer](https://github.com/john681611/detcord.VR) - Shoot a detcord from any vehicle which can explode and clear mines or urban areas.
 * [[Reveal all spawned mines to X side with map markers|Reveal all spawned mines to X side with map markers]] <br />
 * [[Faster night or day cycles|Faster-night-or-day-cycles]]
 * [[Search for all icons and textures|Search for all icons and textures]]
