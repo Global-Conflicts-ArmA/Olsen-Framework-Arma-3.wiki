@@ -64,4 +64,10 @@ The stance setting can be used if a mission maker wants to force the stance for 
 [this, "stance", "MIDDLE"] call PZAI_fnc_setInit;
 ```
 
+## Setting retreat locations and thresholds
 
+AI groups can be configured to retreat to a specified location when their casualties exceed a certian threshold. Use the retreatPos parameter for the location to which they should retreat, and the retreatThreshold parameter (number between 0 and 1, 0.5 being 50% for example) to determine how much of the group needs to be remaining in order to retreat. In the following example, the AI group will do a bounding retreat to a game logic with the variable name retreat_position_game_logic once under 60% of their force remains:
+
+```sqf
+[this, "retreatPos", getPos retreat_position_game_logic, "retreatThreshold", 0.6] call PZAI_fnc_SetInit;
+```
