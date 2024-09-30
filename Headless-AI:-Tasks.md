@@ -106,7 +106,7 @@ Bunker accuracy, spotting, and fire behaviour can be globally set in the `module
 
 ### vehCargo
 
-Defines a group as cargo passengers for the vehicle they are synchronized with. This is typically used for deliberate assaults with transport vehicles like IFVs or Trucks. Target vehicle should crew which is also linked with Headless AI. 
+Defines a group as cargo passengers for the vehicle they are synchronized with. This is typically used for deliberate assaults with transport vehicles like IFVs or Trucks. Target vehicle should crew which is also linked with Headless AI. To have the group follow up with a task, use the nextTask parameter.
 
 Target: GROUP
 Input: Boolean 
@@ -115,7 +115,7 @@ Ensure that the crew is synced to a gamelogic, their vehicle is synced to a game
 
 #### Examples
 ```sqf
-[this, "vehCargo", true] call PZAI_fnc_setInit;
+[this, "vehCargo", true, "nextTask", "ASSAULT", "taskPos", getPos assault_position_game_logic] call PZAI_fnc_setInit;
 ```
 
 ### DROPOFF
