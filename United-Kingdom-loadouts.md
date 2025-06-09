@@ -1,5 +1,5 @@
 ## 2020+
-* [BAF Light Infantry platoon](https://content.globalconflicts.net/Loadouts/BAF2022LightInfantry.sqf) - Made by: TheLocalPub
+* [BAF Light Infantry platoon](https://content.globalconflicts.net/guides/FOGuide/GCTC_FO_FDC_Crouse_V2.pdf) - Made by: TheLocalPub
 
 ## 2010-2019
 
@@ -11,3 +11,5 @@
 ## 1950-1969
 
 ## 1949 and before
+
+ftp://contentUploader@51.79.99.90/content/guides/FOGuide/GCTC_FO_FDC_Crouse_V2.pdf
